@@ -1,0 +1,4034 @@
+{
+  "/bin/py3versions": {
+    "hash": "8b0eef6d34bd68477d81d89d8e6bf91d6a991cb5034351d564731aa013b6e7e7",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/pidof": {
+    "hash": "7cc77d6d070b63e53336eb1233f1d2ceb131d185c200f0043537bfc7d0e4699c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/pdb3.12": {
+    "hash": "8d2a36cb0c9a4d8eda57e1a4fe153fff2724570286ecf520648aee4fe7a4fff7",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/ld.so": {
+    "hash": "f572bd122e2b3b14d2f9d8d4345e1351fd9fbf26f9402e3e42ef36b65f833411",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/znew": {
+    "hash": "969931d9eadae06db92a01b00458aa43d86bdf3692020d6f10b0fb8d060e1f38",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zmore": {
+    "hash": "bb9ee270bee119238c74779fb5fa5cddc7939ec4923a22c5649bcb9aa7d70b76",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zless": {
+    "hash": "e29f317fc56ce49eb5bd1e938b7f87923b91b40e5516ec9146f678519330f6bb",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zgrep": {
+    "hash": "2f506d3547724df8e8dc9bdfa73bccb1a641b530fd5a40adc9b537f851d86b7f",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zforce": {
+    "hash": "61b3a0106c72648199611b79caf2e7a8c0800a8ef5745193cc0fa16455a79901",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zfgrep": {
+    "hash": "87ab5f4c7cb344e409d614d1a69cc156b3b1053d6ae0b59d8e2c2131f3e63e5a",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zegrep": {
+    "hash": "67ee7fadec7ea53b4c1f8cfc3c81427b29c0b1381e80b55642617620c84d0bcc",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zdump": {
+    "hash": "11c0d339a4df801f5a8af3502fd720aad1962b9babd29c078ea90dfea7e32efc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/zdiff": {
+    "hash": "1bcb10de5c01db497f845980ee4e79ec32f025443588a7410ba5001512a61ec9",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zcmp": {
+    "hash": "6e6da15f127e06d61cbdabb59d3ec9b28b8605178dbe2acf7d275aa6d22e2d0f",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/zcat": {
+    "hash": "f0b4d86b6a10064b7f2f41a452ab5437f61d4f17d8b1ab3488f3f345519f4f8d",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/ypdomainname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/yes": {
+    "hash": "b2d45f3663fea8c6439aca6484ff728ba83f75ca64dfc1118206866fcde7b96b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/xzmore": {
+    "hash": "e40b6cfbd6dcfd6fa46b721f7afb36efbbf3a8fbea1cd20f64b6123400f39306",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/xzless": {
+    "hash": "a25b3dee9826b993f4fe0043e6d3073c6658925c28afc303917d62b1cf465051",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/xzgrep": {
+    "hash": "e83ca59b0c0e5eb2170abc6d89a34980fd04891399a65ceea18d810301a275e3",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/xzfgrep": {
+    "hash": "e83ca59b0c0e5eb2170abc6d89a34980fd04891399a65ceea18d810301a275e3",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/xzegrep": {
+    "hash": "e83ca59b0c0e5eb2170abc6d89a34980fd04891399a65ceea18d810301a275e3",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/xzdiff": {
+    "hash": "551e26acd2c7d3f56ab6f43916cfcaafb96955eda66b656f1ed9a708f52e7667",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/xzcmp": {
+    "hash": "551e26acd2c7d3f56ab6f43916cfcaafb96955eda66b656f1ed9a708f52e7667",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/xzcat": {
+    "hash": "8731f928d16eacb3ef63ca3b8e577e75278aa9a4f2d3ff2e7a893a3cc10a9a69",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/xz": {
+    "hash": "8731f928d16eacb3ef63ca3b8e577e75278aa9a4f2d3ff2e7a893a3cc10a9a69",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/xargs": {
+    "hash": "e4d376e8f56a26f8e968566585c6cdbf593e5c77d271b5a16d85d449e57d5993",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/whoami": {
+    "hash": "b343d2897406079412602444fa770ab77883d10fe1a6377037c685e661a099c2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/who": {
+    "hash": "86241a04845582021c9b0ea00fce0556c89524c104a179ae4c751a63e3b95023",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/which.debianutils": {
+    "hash": "59e7cf8b9bd8711ae1aa6f7bbbd4132b61492409c3afe8e1505225efda1cb8f6",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/whereis": {
+    "hash": "79aa2dbd6d27258160b575b056e31a789435f8df8178e99d303cfe1dac12c767",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/wget": {
+    "hash": "3fd5c8d788f901b311adb83a16aebbcbc13b76a8a95906adde784c070bca545d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/wdctl": {
+    "hash": "53ca043534d84dbb6618aecb42de4d841b4fb682f6aadd79c18c86d2049050ee",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/wc": {
+    "hash": "62fc97aed460b9c4a328e6731f9869aa132d13bbf835caef1356e85234347e10",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/watchgnupg": {
+    "hash": "6064ccfadfc4f73f9da61c0026f31b416abdacffbae5f21665f8e9dfb05cd280",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/watch": {
+    "hash": "d498378ce59aed8f1c9713ccd7dd378d06532d5f37905ecabf2fbcc9bc5172a6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/wall": {
+    "hash": "a9aed499a72169b43a763b9be98e78b8c23667398107396fd5864358db202f01",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/w": {
+    "hash": "f83cfbccfb00e658088397fc002158b3fe21c643c22751f9cb9ca01baf3447b5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/vmstat": {
+    "hash": "73924192f6f599514e4fcf3c43456a5d1b921db57f3a25e36cfd2311090e872a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/vdir": {
+    "hash": "a466de12049b219b15846865e2f45d14c53798688196749b2ae7ad9c4d88cb9b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/utmpdump": {
+    "hash": "deec2617821dbce7b3b935526e48ccb167c893cba074cdf247ae167f7ae1a42e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/users": {
+    "hash": "2bd6f8366d9645d6bf036662dca68f91c157f71cd617dbdab768b25c7c15a90f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/uptime": {
+    "hash": "42164f8374ef9688afa1d3a261de1c89a7f6541ea494f49d0328f69cc00d0f43",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/update-alternatives": {
+    "hash": "0b0e9203320e1596735b10219f9863c303d107b062ed0798e663a904cd658d78",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/unxz": {
+    "hash": "8731f928d16eacb3ef63ca3b8e577e75278aa9a4f2d3ff2e7a893a3cc10a9a69",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/unshare": {
+    "hash": "b08d14640643ce753366d48928b93efb3bf345f0cd03e054346e23450328cf8c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/unminimize": {
+    "hash": "36a235214133e557df60d3a417df146fe113cf54b36c8757c4f15d6378cdc5dc",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/unlink": {
+    "hash": "0e6204f1ac42df0e51427aa98f40a48dbddd3ec1a03f03f09e15dd53cae17ef7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/uniq": {
+    "hash": "04693e64c265af6dffff2635c22185de181c8f88135f54b7a1bb0ee1accae314",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/unexpand": {
+    "hash": "989997f883cc4b4fde6522d9f182320fd830308e785ad6a87b1bf41cdc746bae",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/uncompress": {
+    "hash": "55c2f67ca4c3cca0ebac659f0075461dd671ec4937ecd6c71123bb49ed322ebd",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/uname": {
+    "hash": "c82a4cb57ddcf5320968bb33f7aa2c23f138e8363738dd3a28914c8a384da262",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/umount": {
+    "hash": "0c0b22af2632d8d5edb65ba87220e074e8a608437ff4a764601b6237e84c034b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/uclampset": {
+    "hash": "1cda9172791ad90c66fb765581fae2d8192efedd879adf46bf96d7073dad2d7c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tzselect": {
+    "hash": "0098833a1d94374c6318714324ac7803347067628088f1ee3e4a4d1b3c808607",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/tty": {
+    "hash": "e8d32a9d183696115d23c1f6423b18d645fcb43f21e9a37bd39b2c7fdba80c01",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tsort": {
+    "hash": "01a960199e77af3ef6bbb9befba8e23225b1a79f419ae545469ec1c17a19f7b3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tset": {
+    "hash": "115732ca8f1d17984e72b5efa8b019637d88e2d18c9827eda8dfa69b6985fdf8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/truncate": {
+    "hash": "12376283f26a05e8665bd1b1ae6b74d8cf1eee1a69e3e545008b21102643eee6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/true": {
+    "hash": "1353d91880f45ffc128b517d406aa7a22eb83de0a9ed76fec93c3909874989f6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tr": {
+    "hash": "bb1c5a0c1b56cd963b9d52e89f3bbc4dcfd51f28f93aa24fe2fe0605a27cfabc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tput": {
+    "hash": "4496ea2f48063f9e95665686643f6fbcb5cda40698a15f162d10f5e2fdad0591",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/touch": {
+    "hash": "c9b5e156e394ede6e9449d8800a3b9115cd3e1c70e318d33a1b0a46e7070aa11",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/top": {
+    "hash": "c87663a75421984791e955deb071cd233930a69dc5f2acbf89f71ed196c3f264",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/toe": {
+    "hash": "3d586092264127974f3b11204bde240f994e093d26a7a2f81a26a8057a1d17e2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tload": {
+    "hash": "5cfd3cb2a129708b64a60d0a871ca9c30efe615e47843f4a7730ad7a948e31f1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/timeout": {
+    "hash": "52c67910ffecb65d1d5172e01720145c54941aff91e7b3a11ab222c86fb425a8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tic": {
+    "hash": "5b35385bd95855f31a3cad4ab0912f79a0e644cb75d4c4bf2212bcd847ecf0dc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/test": {
+    "hash": "c95185771529c66cc141ccc38dbc31f0f7654e136e7e452cc430d68cfa6b0d1b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tempfile": {
+    "hash": "dad4dd9872307c09aeee6cc003815d7c58fd60364a5616b289e8526efdc1cbf6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tee": {
+    "hash": "eb03be6ca8edc2480e3b70ffb343e5e07d0dd37c8867837db649bdbc0c123998",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/taskset": {
+    "hash": "f7bef075f895f9565290d354f7b29a1a1b619677227b86625a13e1f4046fc2de",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tar": {
+    "hash": "867ff0dfd2d702cfebcff6a64eee5835c928fe359b9deced92e442211362d16d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tail": {
+    "hash": "48bae55381acf7e3df87f97b7c54d37f1b814cb61c8f1ebaf95a1b119130b47c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tac": {
+    "hash": "92994dc8a1e01337ae0c3c4afaa394c352a5e3ec3e758d4942853634abca6462",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/tabs": {
+    "hash": "a55319025832d9c07fe31531d708ca9e7538c898715209311d6a4247cbfc0aee",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sync": {
+    "hash": "b3ec26834d0c3e175b1503ba42c82b120c296246be5d5c4b535e795c9450efa8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sum": {
+    "hash": "1f96b7a5c6c8b0beb25f11945d43aaf9a9dba3e94895ceac351a7794809f1516",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/su": {
+    "hash": "ff820228691bb515f6213b17db494190b40afd373bc0ec0c53b0d1c826bacbad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/stty": {
+    "hash": "263a1cb9815fed1fec1dbb0de5e6682c256df14fd06c76ade824d391194aa41b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/strip": {
+    "hash": "17fd44230e5e4ea785bfa6997dbc6c7a6d09feec5a304e76890c975e2ab9edad",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/strings": {
+    "hash": "805ec62c58be7621eb9413087cd7ef3737c20a1ea5af76e5f761d8b7e086f2d2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/stdbuf": {
+    "hash": "81741c34dacced79189d3b801af2f37e5883a3a1455260289c27141de0638fdf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/stat": {
+    "hash": "3325d2affb7f9f4fee485b10cff2627d671e4cf9856254bb1b80fbc77c17da64",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sprof": {
+    "hash": "9f850566f8ee9e5da640952c489417d2d63de1140abfb34b25708baafc1956df",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/split": {
+    "hash": "ccbc25d89a3c0ade2d1723af69fa82e4fb9822adf7f374a29892a67e695afcf2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sotruss": {
+    "hash": "a9f655b63a10a39fddc69f781a06043055a1c8528600a1bbfd06b4db3b81bd62",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/sort": {
+    "hash": "7a9c9d10ad6b60c0fe7c4f7942842281b17db609c9380a2f2deef3eb8a5d940f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/snice": {
+    "hash": "644a8de8bea0bea81a0133fe81ec93d6ad5985b2b69e19fa24d6c52d414e1d7c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/sleep": {
+    "hash": "4a069d112561c6b5533ee0184aa2ee867be45176c6bb07d732bcde4e6ba58a89",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/slabtop": {
+    "hash": "136699d09efd98ea4660687cb18a442054016a1c51710491f90f0866928bc9f3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/skill": {
+    "hash": "644a8de8bea0bea81a0133fe81ec93d6ad5985b2b69e19fa24d6c52d414e1d7c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/size": {
+    "hash": "b131831942bf669e61b68c17a741707e92bfed9f72ead022ff5bcb3da41c191c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/shuf": {
+    "hash": "64eac3deadeef2a7b1f90f1aacfb9482fdc2c9a90f64902030ad4b373f670921",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/shred": {
+    "hash": "4ce44ce0676fbc1e8bf3ebec6030c2b4f6bb74937f850cb6debcdbf37b9a1a45",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sha512sum": {
+    "hash": "155740068718aeeeb8247ea85c09d58fc75561be5111050ff82b11a5e651bdc6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sha384sum": {
+    "hash": "8a1315ba8c0f5a03321dd572c471eacc633897b7793eba839da46b61afaea235",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sha256sum": {
+    "hash": "0d7b5c0cc4132d6a17b3a005f2949d0e2b16bbd7f43c35c9de251ef673742f19",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sha224sum": {
+    "hash": "3548ca93d47c19bcd56f9b371fa53dc6c777867911621a557d785c085ec9d4e8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sha1sum": {
+    "hash": "908027d3c4c5ac9340f7a5546cfe702a606ae6ef0cdbba368d09b8dc89bb09c6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sh": {
+    "hash": "c883d9c27228339580994a1d0ea960645368c7d1b960a712bd0c655860c2d0d7",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/sg": {
+    "hash": "e8be2a2bd7c015f6bf3f8e721878a844070d17cbbfe354f2d80918a578597d58",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/setterm": {
+    "hash": "a4b28b971657850ddd1a4835f6b1908bd3972be4e9ca9d8a0eefea8be0b21dfd",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/setsid": {
+    "hash": "ea8b059e496a6f73913429df56573cc3c42f42f497a8fafe1f28239e07a5971c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/setpriv": {
+    "hash": "b15b767a802ef07cc527acc0a2f4930da9dc9a78a5942ec568a23b6c8568a0f0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/setarch": {
+    "hash": "e5cc53b2e6e86b217f688b8ad1dd99aa6f6e7d12704538137c476009bb67d545",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/seq": {
+    "hash": "7a6475aa6cff5e372b0289354fe826b8fffc9ac75dd20bdb3b3845cf74cacfe3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sensible-terminal": {
+    "hash": "98bbedd54ce47886213d09ab622872e4fb1742e9ba325a0202cfb8e3705ac510",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/sensible-pager": {
+    "hash": "c1cc2231c552a691c0a7da73f9e79954cfa785921019385a2b7f1dedb4446940",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/sensible-editor": {
+    "hash": "3c92be6eb21bf661df4cc75caa3bd1d587378b313d981ec17af318532d00689b",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/sensible-browser": {
+    "hash": "0da2fd759bef3369bf3ff660ab0285525ac80836c5cc8adff977b0f714be2945",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/select-editor": {
+    "hash": "46ce6e3872a1807f83a958d647ededf626f3aab13ad4b078493358c59aa5b97e",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/sed": {
+    "hash": "875bbfa64ca563363629ce4aa4778e937e48ffc668562a798159095dcaf365be",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/sdiff": {
+    "hash": "661b67f524a61633eba317cbc21d691851841ef95f2dcf91f89d7f9997a11f13",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/scriptreplay": {
+    "hash": "2597b99eecec50eea0ad4df3bd597d6ec30c66778d27874c2195b65924a63336",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/scriptlive": {
+    "hash": "1a9ceb3768e6fed679ed789205ba023543e2dfe5d451217a7c7700721c9f3583",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/script": {
+    "hash": "d00980148b838dc2b04e219fb7935e92268e17acc0399ea8000bf5085ebc5273",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/savelog": {
+    "hash": "6a0f55fea1a81f1930c86f534fb5570785b2f12f3da49709e76c3148a89e0197",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/runcon": {
+    "hash": "71805d917684bd509666b83d09dea7d15b0497897ada14bee8f7f3d9cd23b068",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/run-parts": {
+    "hash": "a0bf35fb6e8053a4b9026090016d0e8d1e870705cde7c9f750d58445c4aa700d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/rpcgen": {
+    "hash": "c08bb44246dc702c11bc3f31b5994addacf62c520f28f00f10dd16c8b76a895f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/rmdir": {
+    "hash": "96bbb28f89e1941c06cbb256956fa90691e1ce37a3ef074f2d6ead2cad22166a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/rm": {
+    "hash": "2d9a633908ea48c163bb387102231d861702eb17d9df166124fea652b99aea21",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/rgrep": {
+    "hash": "0a8dd42a068115f058ae57f9f6347e1ef0ae2ffea89bf658b132974246577748",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/rev": {
+    "hash": "4a835f3bcbf699884524be951491c1e8a9592257fa3ffd71ab59f783a8c00915",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/resizepart": {
+    "hash": "57d2a6a96ebdd99faaa200c5ed8e1ddc5d308b9bbbdf77a59fc48557198b2aff",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/reset": {
+    "hash": "115732ca8f1d17984e72b5efa8b019637d88e2d18c9827eda8dfa69b6985fdf8",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/renice": {
+    "hash": "4e4f08f823b327cf1bc0b34dc58369676cc3ac6dc034e1565caccda71015f7b8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/rename.ul": {
+    "hash": "9c89c95e172fe553e26b4aff55a0de420e4d882e94d06c2cac57f3c74584283e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/realpath": {
+    "hash": "6cb72099f97d86ad4b6a05ffd81394c53caaa2e8e224e15bedec5f2ebd815996",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/readlink": {
+    "hash": "26f769dcbbff909ae5528f9e92ee5d536654edb78fe647a3a169c81ef4827c8f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/readelf": {
+    "hash": "4454c0325b55592a5d98b60dd35b287fc04bcbf2466e2b26b13b1e2ff4b9360d",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/rbash": {
+    "hash": "af955ef55333c8fc9c5aa50df91ad1a629d9a79a9afa125cd5e9629585f78015",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/ranlib": {
+    "hash": "613c6d8187b95a7292ef46c9a9f732ac23a197635ada4527312271b50aeef03d",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/python3.12-config": {
+    "hash": "973f18346d6b1e806a89f1340e7a29a8466e5524b90e28df2f6cb8334714c329",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/python3.12": {
+    "hash": "50d2b4d722d4b3b275e16d1d3b23457e5649428af598cc56f83c8544914e4690",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/python3-config": {
+    "hash": "973f18346d6b1e806a89f1340e7a29a8466e5524b90e28df2f6cb8334714c329",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/python3": {
+    "hash": "50d2b4d722d4b3b275e16d1d3b23457e5649428af598cc56f83c8544914e4690",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/pygettext3.12": {
+    "hash": "d6d87fa2841d71debfdec183c7df8752a759ca56af467248a79e2e192f80eda1",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/pygettext3": {
+    "hash": "d6d87fa2841d71debfdec183c7df8752a759ca56af467248a79e2e192f80eda1",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/pydoc3.12": {
+    "hash": "ddbcea7349aca28998c76624ac9b4a692b3edd4ab80c279e7d97a6aca813191a",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/pydoc3": {
+    "hash": "ddbcea7349aca28998c76624ac9b4a692b3edd4ab80c279e7d97a6aca813191a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/py3compile": {
+    "hash": "4ca3cf6f9fbb47571e11c86222f4f3952a22d87f5df37c060388e96b0ef00813",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/py3clean": {
+    "hash": "48c7d9e6a14a349beae906eae5fe8cac9a974bda7a40c3dc3b9e1163251eb250",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/pwdx": {
+    "hash": "92d622ec724bf1dafe937039cf8b8f3a489c59fcf1d401059a107e72087e0c58",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pwd": {
+    "hash": "76d792925a8dc7694c18c7fb84fc9cfc4b2e1aee58ec8388bc2aadfc6afa1a3a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ptx": {
+    "hash": "33c642568aab179c34e860ed7461cc52a566523bb68ec2fd024ef769699c4016",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ps": {
+    "hash": "3fa1c04e29647304817b1ffe9a7600dc80c879ea4c8a9302032799830e0c2133",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/prlimit": {
+    "hash": "b4201de819ebc3ad31b802562afd4ae7d36a0ef4df6e25c57758746ac81da37b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/printf": {
+    "hash": "d1aa1c0acfb1d71cdf2336443d7ce1cb1306d0a09bbec25029a06b6af63c3c11",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/printenv": {
+    "hash": "1674748467f3c47557efa0bc8a152892ef35d9f7947f33cf342d0715f59c7f4a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pr": {
+    "hash": "0d563c3e1e601645f2dbf549f35439016faace73b0554d383e7ceb9f1c219f30",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pmap": {
+    "hash": "1b22197a71a07653eef28c8dee7ee72358a4694b3b9d444b8c1543fd0e20c96e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pldd": {
+    "hash": "ee0a8e97c15473405d11fa702e7cf2ad0426483310557bb4952015dd15015987",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pkill": {
+    "hash": "62b85644146d2ef2a8441b25220e3b1ea8ab7303ae56a828af12cbd87d7fdb3b",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/pip3.12": {
+    "hash": "6d1f19b17ef3ab9b6d3532be2198766bb1709c83da6a6684152b8af1930da6fa",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/pip3": {
+    "hash": "6d1f19b17ef3ab9b6d3532be2198766bb1709c83da6a6684152b8af1930da6fa",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/pip": {
+    "hash": "6d1f19b17ef3ab9b6d3532be2198766bb1709c83da6a6684152b8af1930da6fa",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/pinky": {
+    "hash": "4769e01ce4683b3632ae251338db8ec73dda71e0988aad5e028ea6e539caa9bf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pinentry-curses": {
+    "hash": "4f8a668bd0db04683466dc31385c1ac6f317ce8f7dcc0262157b7238aae7a2b3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pidwait": {
+    "hash": "62b85644146d2ef2a8441b25220e3b1ea8ab7303ae56a828af12cbd87d7fdb3b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pgrep": {
+    "hash": "62b85644146d2ef2a8441b25220e3b1ea8ab7303ae56a828af12cbd87d7fdb3b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/perldoc": {
+    "hash": "d8bebeee62ce30574f40d53182b7fe17619e144233a7f7ddfa3e33ca34deccec",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/perl5.38.2": {
+    "hash": "5f274b9a603831fca29467293198baa1065b1ed4b27100829f81332c292315a1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/perl5.38-aarch64-linux-gnu": {
+    "hash": "ae280d4e10c6f6b7fe22592054e556ce7de43385802cd4e899549d6ffec00d42",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/perl": {
+    "hash": "5f274b9a603831fca29467293198baa1065b1ed4b27100829f81332c292315a1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/pdb3": {
+    "hash": "8d2a36cb0c9a4d8eda57e1a4fe153fff2724570286ecf520648aee4fe7a4fff7",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/pathchk": {
+    "hash": "cadb65f353269fcdf449c62f8a6132eff3e4eab7bd07b2f3ca88593a1c4563da",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/patch": {
+    "hash": "1b04b2a8dffbcfa9d75d17eb386a73f271415142d4e48baab2acfc10b1cca8f5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/paste": {
+    "hash": "ff2c7f722e86f6284e9eb10f3b06c1d775a7270b0f7382dd9edca4875bc997c0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/passwd": {
+    "hash": "8685741e7fc8089ac84764e55e7a1734e14658d7124d020c1f39f3d25fd8b0ae",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/partx": {
+    "hash": "572c08a940ca805d4cfc904b630fcc5794f47f3c128b2433ec52ec156d9c438f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/openssl": {
+    "hash": "f7c13833a1194aa2605a0564e0d04a533525a65c545a76c90719c41ef921f704",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/od": {
+    "hash": "0bf800c6041b239ea9fe51c7733cadeb900053cdd148c7c3166aca723090ee5a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/objdump": {
+    "hash": "6259dbdcb2f04ae27699e2cbda242acac9fab260a62f874ebc5078927caee362",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/objcopy": {
+    "hash": "706ca55a69bc22a1663b05bfb5dc70b125cba8bfb9c96e6948e87e2f7ecfb309",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/numfmt": {
+    "hash": "cea6aa19a86cf76c9aa8fa068a7dd05f5554e7375081a772a1c9bff784f19283",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/nsenter": {
+    "hash": "3be817a40e3ae2f7534dd68e330127726bfac5d9cb4d259ee32d48bfd629a84b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/nproc": {
+    "hash": "0817fe8b5936e71beeba8f4f8574c9056dade62ee8bd1f73344ae423931fb008",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/nohup": {
+    "hash": "27936dbd3ddd23408950b6090b26fa8ee39ba7e9d619a39b60ba84174dd0c21c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/nm": {
+    "hash": "c9b98b5bde93cb2264240b55d4af2b1a005b33474a74d057d638802fe27607e9",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/nl": {
+    "hash": "ad529af8b8a4dc2cd12897c71e4a276bd869e2120c49d4cd117d6410929791d2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/nisdomainname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/nice": {
+    "hash": "6286e44c91ac725f6beb848c97f03c8759e61186e10e0f755752498720092ddf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/newgrp": {
+    "hash": "e8be2a2bd7c015f6bf3f8e721878a844070d17cbbfe354f2d80918a578597d58",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/namei": {
+    "hash": "12bc803c9c5682a953c9c9787df317b2c341992f8c3362b07a6db5fc99efe4a6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mv": {
+    "hash": "819ab9ff7ba77fce6f650208333f821317ff2ee0a35a3e8c59d5f740c396df2f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mountpoint": {
+    "hash": "647c285f6c41542e6c3774fe2aca5d6ff40882cb353f56d587dc2d344ec16e12",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mount": {
+    "hash": "1953dc7dbbe6374d124d5c9c81a28795a6727d04a5ff155646d7bf19e9403f5c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/more": {
+    "hash": "ce02da5d8964b5cdc389406a5ccabaa7e80f9970301fc8f56f50ea6804ccc615",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mktemp": {
+    "hash": "e84165fd9f39d0319808e831e84943084788f41d86cdcc6afc6a4313ff61b7d9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mknod": {
+    "hash": "baba46ef839549689b0af01c40da4b713b4426183072a9ac4bde05db3bda7864",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mkfifo": {
+    "hash": "ce97bf378145c3d8a59fcbf3f4eb70bb913c3828fc3a974b43bd74821bf7e1d1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mkdir": {
+    "hash": "5bb41de66c90eb01f90b2a483f26665da2cc06754a0c8d2d670a84f7f8c2ce33",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/migrate-pubring-from-classic-gpg": {
+    "hash": "f9b2cce05ec1f3b8589e89691c3d22ea0ec9b9f179717e28344c5b402e8c8c02",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/mesg": {
+    "hash": "62eed4a18a218e768f216ab325cdbc536bc8bef99cc8b03ff9adcaaf86a0572b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/memusagestat": {
+    "hash": "f63ccf278289e046d2da45881f4fc2584dd4f0b38db845c7f17c32951e77785c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/memusage": {
+    "hash": "0ee52e96125019a93a2347082e92d00300c203d14ec0680516b6c3bdbbb1f0ae",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/md5sum.textutils": {
+    "hash": "3013cb8d14a9baf550b19b8b5839b3b8b1c5b2bd8e8798d1cdb84cf852cb2a52",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/md5sum": {
+    "hash": "3013cb8d14a9baf550b19b8b5839b3b8b1c5b2bd8e8798d1cdb84cf852cb2a52",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mcookie": {
+    "hash": "4cf732988eb3fb735a37da3d631638204d5966182a2ed4b7508ae9d1b63a337f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/mawk": {
+    "hash": "38a07fb3962f22f50f09ed60bb7cc945053f25cd48519b974e597c4ee7a97a0c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/man": {
+    "hash": "1150abfca60bce252e8a6a449719fec697aa8ac844ae330882a1618a78db05b7",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/make": {
+    "hash": "abbecc214fcadef6530d1cc137bde7ceb74cae3f6b992c7d10a8669a7314c7e0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lzmainfo": {
+    "hash": "25f5dc502bd0819296adb31c00a1543313c47ff27f7db8599ca9364191a23e28",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lto-dump-13": {
+    "hash": "b7136c6a7c99fbe2c57d6052797930d02f50a1d670b45f761e59dd773f27e6da",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/lto-dump": {
+    "hash": "b7136c6a7c99fbe2c57d6052797930d02f50a1d670b45f761e59dd773f27e6da",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/lspgpot": {
+    "hash": "aa7a7b1d982fc8de67cb90b9cefa984962a91efae153adb7e19d461742f7b1ba",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/lsns": {
+    "hash": "ad843a6908fe9dc365ed8de31816a0f9eb8ea7629d8709ce917d3ce6c7e6a385",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lsmem": {
+    "hash": "cef845937136f7a161b990eb6f2382e1cbf8ab6a7448c3958d1cf6a2f9fb5c0b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lslogins": {
+    "hash": "cc2cc44cebf125c6d9a2d591d945fcba53a533c4d2d2daf8bdf8e4fdbcdd1414",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lslocks": {
+    "hash": "419352977cdaf53ed0573e2e079f21eec65a83db962d2a4733748a8371387502",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lsipc": {
+    "hash": "51632544af4f2f608359731b0848f69aeca878bf9dd4b6aa6775cf2a5947b785",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lscpu": {
+    "hash": "817c7e135785c28779bd168d1250c0340ccf25adc670881c1700d2974dad41f2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lsblk": {
+    "hash": "088324aaedb8192ba54bcf87da4efa43f2cf1b0d6ef6fa548475fdbfe948e3ee",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lsattr": {
+    "hash": "cc7997da2d4bf3082c52ad35bb00ebf0cda13b36fb0cb64c181371a9b7a4b763",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ls": {
+    "hash": "14aec4ad11ed7971a16c95505c58a8c58edf08654057b8b26595977c35bceda6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/logname": {
+    "hash": "caddec6408199335ea3780e6468fd90e2b21bdf54bbc70f80a4ae2a0721d11d7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/login": {
+    "hash": "c7274f3267ed4b1a6f620c50022ccbcd3526e73d832e8487f48b9a90f6b9e59a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/logger": {
+    "hash": "d148bd639b4b27268dfc2c14307b912859954dcf96f21065c058d177edd5b232",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/localedef": {
+    "hash": "fa38e3a9d0f7c8f341d04c1cb7f5d63b5a7d63a2c16547c688e35b81652965f9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/locale-check": {
+    "hash": "4ed1b5e3ef576125da9fe4f2c9935853d4c3223e17831725927898d8c3a16419",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/locale": {
+    "hash": "d51dd281a281be2fa463c51ee8147c9b75329ff15c5909a6b2acb3a9cb326bcd",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ln": {
+    "hash": "453b16282ab1c1aa17bd492fb749322fb33ec0104f421c35a9fc9df9cf52da3d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/linux64": {
+    "hash": "e5cc53b2e6e86b217f688b8ad1dd99aa6f6e7d12704538137c476009bb67d545",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/linux32": {
+    "hash": "e5cc53b2e6e86b217f688b8ad1dd99aa6f6e7d12704538137c476009bb67d545",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/link": {
+    "hash": "35fb92d25213936bd915c1481290d0d431fdade69e1c91b8f92849b9024ec995",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ldd": {
+    "hash": "92dd57d131f12d85c5166e9a71664e0a26794b5e4ca79246bb6d39c9acc15d09",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/ld.gold": {
+    "hash": "210ec5ef893b80c3a2b186bb45b2dc90767bc01eada4842a7a88a20e9a8c6e65",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/ld.bfd": {
+    "hash": "524aef1a7cf8053e5d2384e07ba5e87ef3f8cac83ada4ffb31673dde075e930a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/ld": {
+    "hash": "524aef1a7cf8053e5d2384e07ba5e87ef3f8cac83ada4ffb31673dde075e930a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/lastlog": {
+    "hash": "5b7f450f259b044ad80187774777dfe645cd652e935d86bd4e258c58b2cd4f16",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/lastb": {
+    "hash": "13f1ecc70380a234b2f487b93690f4dbe1cb835da419ce5fe84fe9d966fe4c42",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/last": {
+    "hash": "13f1ecc70380a234b2f487b93690f4dbe1cb835da419ce5fe84fe9d966fe4c42",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/kill": {
+    "hash": "073d3e537f9659193d91b546d3dd58e077e2aef4b0dc5bb5b65220137a50a243",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/kbxutil": {
+    "hash": "0b817f27897549d5d4128c6a4e20f04d427424d141e22ac6c2497aa6f22587b3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/join": {
+    "hash": "f8d57fe6273aed7f0a10755d56e074d767c584ee415671efc8b35e88bfb17f82",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ischroot": {
+    "hash": "ca886bc4c52cf50b3239de26fed4da7ff1ae591cc075a581edc9f255462c1966",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ipcs": {
+    "hash": "9de06a9fca6668cd8b84bcecd88a33697fc98476012afeeed0118b896468a84f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ipcrm": {
+    "hash": "6737a5ed2c167004d2b16a810f086cff906353c80f21e84d513e2a590b2e0f31",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ipcmk": {
+    "hash": "e324ba7d6885e792b2e2d123bdf6a42902d7658795d643b89df82f837fe50530",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ionice": {
+    "hash": "b661d35d6e40ef5e435a407ad4fae4aa33202306690048f53eb59698881145ef",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/install": {
+    "hash": "d594ebd0bdc5a1c83091ef46d17be4f9db8f53d9976a2b5bb689fc413f1afbe5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/infotocap": {
+    "hash": "5b35385bd95855f31a3cad4ab0912f79a0e644cb75d4c4bf2212bcd847ecf0dc",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/infocmp": {
+    "hash": "17548b88d375f3b05a63c6894993092b0a77747d6457c4a9880f8cf2ba996e2d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/id": {
+    "hash": "ce2103736364a121f350e57917fc27cc9d09979387fa0eeef590e37c475b2de1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/iconv": {
+    "hash": "c17c93084c3898a2fecafe58b5e1dd0340e8fccc48f7f35a9d8fcdce704ca83c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/hostname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/hostid": {
+    "hash": "a4f87735b7cf5fce5df75fd0843529a7fa0b5810a7e69de98a0132f938c364ef",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/head": {
+    "hash": "c91e1374ea5fdc55c0bd433df2f3e9969277cfc4b489e2aa3640b34b33c6d10c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/hardlink": {
+    "hash": "26bf2f28f2460fe0899c8fbab63abb6b30f186c65fd4a88299d5cacf47789de0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gzip": {
+    "hash": "51641b277c149e1b1e33b4ff1debcdfe29c9520b5826ae693927eb7c16a182c4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gzexe": {
+    "hash": "ec1bf1611079caf2a981b570453d4b8b5b4a1efb20dd32138f393eb994b70fea",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/gunzip": {
+    "hash": "55c2f67ca4c3cca0ebac659f0075461dd671ec4937ecd6c71123bb49ed322ebd",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/groups": {
+    "hash": "1097a694dcddd3dde3317b254259ce5dd527d0a50e8835c17736359392e7196d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/grep": {
+    "hash": "fb7efa5f6b958b44258b08ab860b086aaa0446b8b50564b3d43367b2ba4ed407",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gprofng": {
+    "hash": "9f84ce0d46e25bfafd7b51cde36745e142d2193fa568de1ac8b2f662a70c298c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gprof": {
+    "hash": "4077fe64a75f0f55ff8ecc330fde1ab6df5f3adb43afff117bfabde7205d0989",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gpgv": {
+    "hash": "a7b1bc1a88927e6f5b30101c415c311aaa9810f51642c12a6b1a824a4c1df1fa",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpgtar": {
+    "hash": "bc05d5b72df63559c1a4b48c181188dc95c5707a228f9c9e5a02b84be6da0d58",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpgsplit": {
+    "hash": "90a63efcc4f6ecf6f2ab6c68de11f98c70b9fae32dc3cb8a6931edc14ca65bcc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpgsm": {
+    "hash": "2dc557e15d14cd13cc852f0a06a6d68365e28437680ae01b7d335661992c3b33",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpgparsemail": {
+    "hash": "1f7ace8b3d952492e468383597c42bf99bae855987d77db268ffbca691175ea1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpgconf": {
+    "hash": "c963223a000f287aa8ce6eb264dcd54614e51d5701952694ba73866a8f16e6f5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpg-wks-client": {
+    "hash": "8734a69c4c16259d8bf436effca1a610d6b6c8508b3c3ec667de602470b9bcfd",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpg-connect-agent": {
+    "hash": "e6206a01b83afa1b0ce9c594dbb08cdd650c1974214c7f171bf2b25d86704789",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpg-agent": {
+    "hash": "5bd7c61c431192d41478e288e6f5bba0287aa5e766b007db82d25f27c8b8cdd7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpg": {
+    "hash": "d0871bc0b26cf1308ace6f6fe800de2a4d914e9b8c67c02f9c1b6adbb778c41e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gpasswd": {
+    "hash": "a9ffc9491711b0e10a49328a39ea5d5fbcfa1b326224152fc95596373a5c6200",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gp-display-text": {
+    "hash": "1956637858111b8a2f234752615d475e8cf72a0c9566d8e5c1008c4c39cb69ad",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gp-display-src": {
+    "hash": "3bbd2a9b7362c28116f211ffa347712de1c4623f8376583c27e42ecadc326376",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gp-collect-app": {
+    "hash": "1325d7c9cd5014083ca732698c5efa98f6b1bc7e994fdaf1e6302cb030c53b4d",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gp-archive": {
+    "hash": "92b3e283618ef7767fe97120dd038ef5944277550c3f9071abffda1c18b2bdc5",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gold": {
+    "hash": "210ec5ef893b80c3a2b186bb45b2dc90767bc01eada4842a7a88a20e9a8c6e65",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gmake": {
+    "hash": "abbecc214fcadef6530d1cc137bde7ceb74cae3f6b992c7d10a8669a7314c7e0",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/getopt": {
+    "hash": "c348f7a786c636254695bd062024ea619e7a0c02c5fe26ff654bbca4b37c1abf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/getent": {
+    "hash": "c648a61a5992259d8ea8c1a81d7593d907bb476375caed87751fe8d790e90637",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/getconf": {
+    "hash": "08f584b44eda52601e2c2196ebe5e5dcf5537c747b2df7c4c0b984d3b7552919",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gencat": {
+    "hash": "b6103ab3baa4aa8140e1948cfa59139d04add529a6d7ea754b425824749924c7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/gcov-tool-13": {
+    "hash": "f9e7ebd6ba155181700920edea4a9a8f3c85b182b3dc5d0086d6c06de934a413",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcov-tool": {
+    "hash": "f9e7ebd6ba155181700920edea4a9a8f3c85b182b3dc5d0086d6c06de934a413",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcov-dump-13": {
+    "hash": "dda035f42cf47efc7605f7ee530fb1f0e26e47f866b29004a00ac50d53252e84",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcov-dump": {
+    "hash": "dda035f42cf47efc7605f7ee530fb1f0e26e47f866b29004a00ac50d53252e84",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcov-13": {
+    "hash": "d00c09323e4fe3a5cb070f9e999f1518db37f54b7be01f69d16a686a02d6ec9c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcov": {
+    "hash": "d00c09323e4fe3a5cb070f9e999f1518db37f54b7be01f69d16a686a02d6ec9c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcc-ranlib-13": {
+    "hash": "23dbeb73ecb2fe998d06528a42bede293b3a61ac825706385a0bc5f2e1f8cef2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcc-ranlib": {
+    "hash": "23dbeb73ecb2fe998d06528a42bede293b3a61ac825706385a0bc5f2e1f8cef2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcc-nm-13": {
+    "hash": "5261e4e79979bb2ef6c0c830b5733530cbdcaf67125253f1865c1ff3494a8169",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcc-nm": {
+    "hash": "5261e4e79979bb2ef6c0c830b5733530cbdcaf67125253f1865c1ff3494a8169",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcc-ar-13": {
+    "hash": "53d0b03c39542eb9ba8d119ab0a3dbed9ad98f03b673e5578f382bba66ffbb74",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcc-ar": {
+    "hash": "53d0b03c39542eb9ba8d119ab0a3dbed9ad98f03b673e5578f382bba66ffbb74",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcc-13": {
+    "hash": "dc21472a2f0865001620971accab1bc5838774c668d7d7443bffdaa6929f3450",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/gcc": {
+    "hash": "dc21472a2f0865001620971accab1bc5838774c668d7d7443bffdaa6929f3450",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/g++-13": {
+    "hash": "5c84d1b6d35aae9e125a08c8e97fdae406734545d78405002333227aee1ac081",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/g++": {
+    "hash": "5c84d1b6d35aae9e125a08c8e97fdae406734545d78405002333227aee1ac081",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/free": {
+    "hash": "75f10d9f7265e2d7aa3a422c609315a30cf5befbd81cf61d5506b247d57c3371",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/fold": {
+    "hash": "290ff4d46ce8ea8bd79f224a9c7712013786ed4d5d4a6bb775bad05ce99dd113",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/fmt": {
+    "hash": "d38a2135cbdf5b9ac801860dacae4757eed81cb8ad029ead82eaa03b4c912bf2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/flock": {
+    "hash": "428d7ca8a282308d19edf75dee37bb7f27955882bb05918a87c53b0f1242af53",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/findmnt": {
+    "hash": "128f5812561a71888b5e62d52dadb198e107d76af76c13f7fa77d8ef813bd590",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/find": {
+    "hash": "1ee9e96c55e9d3551cebb991882087c5b21d18c4b4ead73203ca84ab54940ce1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/fgrep": {
+    "hash": "f1bdb63da98989d55e56cef651139f70448d4c8f6ea40bb02610be439e29bf0c",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/false": {
+    "hash": "ebffa924a1b101acc5e0f8a0a97eab0a0be92fa03d78837e81333037332e331f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/fallocate": {
+    "hash": "27c679234ebcf6b21b70febcf6511a9790c14a55fb7d99e1e2b6382b4d2d9152",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/fakeroot-tcp": {
+    "hash": "4e7d2de6d4b2a5bd9303c6ee3ef617f5949aefcb4a336d46699b4b7263cb7205",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/fakeroot-sysv": {
+    "hash": "6780c1bbc5780d0804c609d8aabf4c59f34cdb4fa1c865abfdb002b938d90a9f",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/faked-tcp": {
+    "hash": "42d2b2de9ace2723f7419b06ba1370fe33bb8b189804e8bdca8de577fa0775a5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/faked-sysv": {
+    "hash": "66e5f37ee9d4e1059d41fa70cbacd1b9998898d69a381379efa93be85c79b8de",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/faillog": {
+    "hash": "eb028bfd65a96a0b80e80c0fca3a696d26442764ded26bb7e33ec0ee0d4d51a2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/factor": {
+    "hash": "a1b808e90385c3c8f894aade9edc39d3b1478b548d713f59a443266701ea85ba",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/expr": {
+    "hash": "a8b4748989355949fb4d3e8509c2c4db412c648395f7f8b2a3c6e46f740186f6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/expiry": {
+    "hash": "7aea9e8f2a8eb693f1b4dcb0fc4d02d6399960ff9f854ace890b0e091c6452e6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/expand": {
+    "hash": "e07391b3ec906301bbd2ea79132019fbeaac76d2a7cd35b7eae02a3f656ba159",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/env": {
+    "hash": "07003568de4fa95c5cd254b7b03cda14c8898709894f9b481ecea051f3245bec",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/elfedit": {
+    "hash": "b82df84281f8752e9d2ce0d3a75e5ece5ebe86e5a8cad99cb37a2990313312fb",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/egrep": {
+    "hash": "10caa507f39367738ca977a5f2014406159064b072dbade0c0c23a40597f66da",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/echo": {
+    "hash": "d389930dc6d14170ba44a13ed573195ec766d867587b7be5602fb54fa6f8250b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dwp": {
+    "hash": "d2097768837eae8fee1c5fcc3731d6f05a7a78f01ffc5bfe209bba45be03aa8c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/du": {
+    "hash": "5fbc41316b6645b4e15efecaf5c9a849f4c0748053c00effb6d078a9c5f82362",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dpkg-trigger": {
+    "hash": "dad0bbc64896af67b347bc2ff1eb06d564f2423b016271db0094fd4c8d996dfd",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dpkg-statoverride": {
+    "hash": "9cb1a4dc05bdf8b259759cca47e4b377db4d5165608579b3c482f8530500037d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dpkg-split": {
+    "hash": "7273d8519fa8792eeaeaf969fd5ab27a49cc2497164a65e82fc9dce3c6e6376d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dpkg-realpath": {
+    "hash": "209be6ae092e387589b11752c165e943f0c8d6e940694025d5cd41df4cb49642",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/dpkg-query": {
+    "hash": "60594d4de9dbc2b7a92f5ac7f42f3b4346eba214c0c49eb824f0e55324a05cfc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dpkg-maintscript-helper": {
+    "hash": "c1ebe2d1281240872a38dd16dcaea57d48a66978f500eeeca58689ae006ca342",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/dpkg-divert": {
+    "hash": "f729d92f9a2a9815e54936b3d8bfdb16d62b546b517e5f0d3b6de4fc737d4e78",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dpkg-deb": {
+    "hash": "0c35bf1c58658a42041962d4ea193b74df553211eab773d8f9bbf30816c5adac",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dpkg": {
+    "hash": "5f71e93b269c991f3ffed4309a599ea5e20567b5f6a6c43cbf45b6f2ba6d363a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/domainname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/dnsdomainname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/dmesg": {
+    "hash": "95c0a5183f57f9ab0787eec2b83154f86d42ba16a8a6b84800f4a1d4bc778f9f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dirname": {
+    "hash": "024b83d2a99943189341de424dc8a671fa4ce3a54f9f28a12088054b32d293cf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dirmngr-client": {
+    "hash": "67a7d2dfad417fc2d49fb362fc168a65ecab39c27ccd4eb3d16520629d9ef5e8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dirmngr": {
+    "hash": "28e20fb6faa3c908b61b1d3dd905af7e467a85c6eb37b3bbe9d02d491f13335a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dircolors": {
+    "hash": "08987c90f06531206b811af6fd5634f2b1d1e26f10f0d8e690a6e334e6f6a33e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dir": {
+    "hash": "f61089675fb6427633246d4e17f8b8a1d9ba20f052aa24ce43cb620585bc9ec0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/diff3": {
+    "hash": "9c245bf3c888d25e0befabec6032d48a87e61e70d19e822558a1a6041b261b3e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/diff": {
+    "hash": "8a4e71dc45f025517c4df4bb4ff97e671754dbe6eb365f71cfbb57c6aad3cf20",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/df": {
+    "hash": "525d6e59c39f134fa6fe614bee5f0638c332b403163b83c5878620db540c60e6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/delpart": {
+    "hash": "0a41a8ef32ed8b170adb3f44e2beaf98c0aed1bd01861d132e9f7d82789ac3f1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dd": {
+    "hash": "4fb68bc735dfe7e3d705aa28e42e25cd900ad3482d9a92b4d5cc99e6b7dae488",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/date": {
+    "hash": "ea27d35746fd20a4029ea9ac3b7370f9439b53493b6004b9d7f88525eecd112b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/dash": {
+    "hash": "c883d9c27228339580994a1d0ea960645368c7d1b960a712bd0c655860c2d0d7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/cut": {
+    "hash": "5f6a0bba9eaf1068e6a51fdd2a6b82deaffcb2aaa43f48ab180ff08227a361e5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/csplit": {
+    "hash": "28e41a435c71349918642baafa666757f595391048e717ad707e801c85386e3c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/cpp-13": {
+    "hash": "c33b6312f260cd38d093a72b430195d13212563b97932e75e42a38d7388e28db",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/cpp": {
+    "hash": "c33b6312f260cd38d093a72b430195d13212563b97932e75e42a38d7388e28db",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/cp": {
+    "hash": "ce2936220ea04c2e3f3e60e91246ddd8987ad4aff99f3466cefb1005beb19cb7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/comm": {
+    "hash": "e915f8213a2e6c795f0542dd5a8619b4a6e4ea3bb6ff024d164b2e3c532067f9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/cmp": {
+    "hash": "e7a3863a965c20d9b4beaad4736ff4406108bb88ba2d09a122c931ca246a0db4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/clear_console": {
+    "hash": "22f0ee4504073fb21f9554b7190c68240840d27738113f2943e7c3b3f2676034",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/clear": {
+    "hash": "b9694f265c3a848c7ea26df77f88355b08f4b09f0bbaab94b6601b307f9a8f89",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/cksum": {
+    "hash": "57c1c56d011d5b6dee8a75e671435c005acd21da940fcf9c94ca07d309aac3e2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chsh": {
+    "hash": "bd0c486a0f316d99405abbc7553260fbb9611293ec2239f95d760dbf4224a6fb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chrt": {
+    "hash": "80facbefdc10ba67a5145cbbd69ec3bd631b953f9160ccd786a54752a6ae4859",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chown": {
+    "hash": "304a850ecc70c05d9f09bf13f967e15e207205a1e22c9913895899058f2f0ce5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/choom": {
+    "hash": "67667432392e3558ccaa4120d85ec0803c8a7ea14e06fbf58f14276020b15b49",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chmod": {
+    "hash": "46ea3767cc9457255964999b7887c384f1b48351cb38df251e2f612a6c819284",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chgrp": {
+    "hash": "e88b1226cd5759358194e559b5ebc730f59b9d1cfa9b64194b93b9d9dc65be37",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chfn": {
+    "hash": "ad99bfbcedc731883446b2402a3ac51603d3d2d21daec02b11e9c84db5ed7e96",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chcon": {
+    "hash": "ce9dd941710133c99bac15b504581a651863e7934ba36405fd97533481b14dce",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chattr": {
+    "hash": "58650d7f80deb4e41f4af258c364402acd2a113cb3bdf34fb4d8909219c090f7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/chage": {
+    "hash": "c47a9d4e8b9cc11124a660f8d4b5e4dd6d42e9059f9fcc925a19014b69418983",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/cat": {
+    "hash": "a863af24b73420272dec4d15e5c5228362a074b802b73679a6a2c56e8141fc67",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/captoinfo": {
+    "hash": "5b35385bd95855f31a3cad4ab0912f79a0e644cb75d4c4bf2212bcd847ecf0dc",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/c99-gcc": {
+    "hash": "5d3a3621b0f1272264a4d37e379300f2495aabef997eb12c2f8b48cf16d01366",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/c89-gcc": {
+    "hash": "999b40b67f690638f601d76b756d529dd40a4325f42dfd9fd2e629ad0a91947c",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/c++filt": {
+    "hash": "27acaa845199ddca9268fb72b7f924f2032d8a3e864339890fa090bdcf0d187f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/bzmore": {
+    "hash": "0e7ca63849eebc9ea476ea1fefab05e60b0ac8066f73c7d58e8ff607c941f212",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/bzless": {
+    "hash": "0e7ca63849eebc9ea476ea1fefab05e60b0ac8066f73c7d58e8ff607c941f212",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/bzip2recover": {
+    "hash": "b9687b2a2f5752abcefb62ea70161005f5debc0cb7a1273fb27ff369aee348fb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/bzip2": {
+    "hash": "7127ceac592356c5ed26e22aa3d21b75b397276553077910e2ae20c1a950e45f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/bzgrep": {
+    "hash": "3300749d903f145a8815c07fa1389dba04268fee1fec97ca1f01abf07ac5ee04",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/bzfgrep": {
+    "hash": "3300749d903f145a8815c07fa1389dba04268fee1fec97ca1f01abf07ac5ee04",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/bzexe": {
+    "hash": "bd3ab362765b5313aef3bdd1845ef4743f33ce98ab970b045d872a2cb4536951",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/bzegrep": {
+    "hash": "3300749d903f145a8815c07fa1389dba04268fee1fec97ca1f01abf07ac5ee04",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/bzdiff": {
+    "hash": "d115316919735ea43b057063dad2609b05051a11f3819291a403ecceb55ba102",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/bzcmp": {
+    "hash": "d115316919735ea43b057063dad2609b05051a11f3819291a403ecceb55ba102",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/bzcat": {
+    "hash": "7127ceac592356c5ed26e22aa3d21b75b397276553077910e2ae20c1a950e45f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/bunzip2": {
+    "hash": "7127ceac592356c5ed26e22aa3d21b75b397276553077910e2ae20c1a950e45f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/bashbug": {
+    "hash": "a676ca94526cfba4eeb6f743406d0a650e48567bd4fbcb77c9326a00c19bef4b",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/bash": {
+    "hash": "af955ef55333c8fc9c5aa50df91ad1a629d9a79a9afa125cd5e9629585f78015",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/basenc": {
+    "hash": "700da7ecbbba8db65f414f5870bc9d1fc8c7bf23626987bb20574cb9174f69d5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/basename": {
+    "hash": "675ec355c187ef4ac9e0a1ca0ac8df6c87e456f191b24c4983444ba5da2b457e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/base64": {
+    "hash": "3da7d10190ed45716720d68cd1693aa57149abceb3049afd8053863fe7266cb4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/base32": {
+    "hash": "32372556830318f636708deaa3bfa08e0c7b75abc2aded0b53b0763a89acc787",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/b2sum": {
+    "hash": "a089457f7c16ec97b09dde58b1bc97fbb37942c9d7741ef742ebee697261053b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/as": {
+    "hash": "7d8c9ba6dcbb0f2cb87a28d470be73308f8dffba7be6a11384226ca28f2206e4",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/arch": {
+    "hash": "4b03b46f93f0767e05135171ef4209588ff5647e09b133042bf9f0adc46f78ad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/ar": {
+    "hash": "29e3162aee43a5fc09642f2f47b3e48b4893097a28671ef2fe3c7af87c1bfa59",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/apt-mark": {
+    "hash": "847f7abe00572ea4c136225a231cd42a56a2513e2c170f5fa174a0dd70b1576f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/apt-key": {
+    "hash": "45ec8c948cb0f17b38f27b4d8235596b17ece3b7eea5afcbb3be8b1ee5a98c77",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/apt-get": {
+    "hash": "72a25a79b0549eddd159182c427e9f65a60a2e393232524687b7cbe9b163232d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/apt-config": {
+    "hash": "2e791791b1149da102b375b36915fc5902f450e05f6fe1711f593a56223ee319",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/apt-cdrom": {
+    "hash": "8c7f4ad4f4171b24238e18659447cc3cb7777d13b44bb6b7569d9a0e54013ded",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/apt-cache": {
+    "hash": "86961892a2a0f6d3b70234b334fcfaaccc2f0c015924d43101647553856f750d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/apt": {
+    "hash": "25091d790a7f2e44a0df654d985bb555976e0cfb54eade2a7cb81f81d7c45345",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/addr2line": {
+    "hash": "644ce4e7356312a0eec308fe70afb9da4bdae62c1a5b2cd4fa3bee25883777f0",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/addpart": {
+    "hash": "91a9265403e998f3875cfa0e4d925eae2c8ec7a7ee61fbd8f238ada58bdda82b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-strip": {
+    "hash": "17fd44230e5e4ea785bfa6997dbc6c7a6d09feec5a304e76890c975e2ab9edad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-strings": {
+    "hash": "805ec62c58be7621eb9413087cd7ef3737c20a1ea5af76e5f761d8b7e086f2d2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-size": {
+    "hash": "b131831942bf669e61b68c17a741707e92bfed9f72ead022ff5bcb3da41c191c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-readelf": {
+    "hash": "4454c0325b55592a5d98b60dd35b287fc04bcbf2466e2b26b13b1e2ff4b9360d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-ranlib": {
+    "hash": "613c6d8187b95a7292ef46c9a9f732ac23a197635ada4527312271b50aeef03d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-python3.12-config": {
+    "hash": "973f18346d6b1e806a89f1340e7a29a8466e5524b90e28df2f6cb8334714c329",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/bin/aarch64-linux-gnu-python3-config": {
+    "hash": "973f18346d6b1e806a89f1340e7a29a8466e5524b90e28df2f6cb8334714c329",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-objdump": {
+    "hash": "6259dbdcb2f04ae27699e2cbda242acac9fab260a62f874ebc5078927caee362",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-objcopy": {
+    "hash": "706ca55a69bc22a1663b05bfb5dc70b125cba8bfb9c96e6948e87e2f7ecfb309",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-nm": {
+    "hash": "c9b98b5bde93cb2264240b55d4af2b1a005b33474a74d057d638802fe27607e9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-lto-dump-13": {
+    "hash": "b7136c6a7c99fbe2c57d6052797930d02f50a1d670b45f761e59dd773f27e6da",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-lto-dump": {
+    "hash": "b7136c6a7c99fbe2c57d6052797930d02f50a1d670b45f761e59dd773f27e6da",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-ld.gold": {
+    "hash": "210ec5ef893b80c3a2b186bb45b2dc90767bc01eada4842a7a88a20e9a8c6e65",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-ld.bfd": {
+    "hash": "524aef1a7cf8053e5d2384e07ba5e87ef3f8cac83ada4ffb31673dde075e930a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-ld": {
+    "hash": "524aef1a7cf8053e5d2384e07ba5e87ef3f8cac83ada4ffb31673dde075e930a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-gprofng": {
+    "hash": "9f84ce0d46e25bfafd7b51cde36745e142d2193fa568de1ac8b2f662a70c298c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gprof": {
+    "hash": "4077fe64a75f0f55ff8ecc330fde1ab6df5f3adb43afff117bfabde7205d0989",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gp-display-text": {
+    "hash": "1956637858111b8a2f234752615d475e8cf72a0c9566d8e5c1008c4c39cb69ad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gp-display-src": {
+    "hash": "3bbd2a9b7362c28116f211ffa347712de1c4623f8376583c27e42ecadc326376",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gp-collect-app": {
+    "hash": "1325d7c9cd5014083ca732698c5efa98f6b1bc7e994fdaf1e6302cb030c53b4d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gp-archive": {
+    "hash": "92b3e283618ef7767fe97120dd038ef5944277550c3f9071abffda1c18b2bdc5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gold": {
+    "hash": "210ec5ef893b80c3a2b186bb45b2dc90767bc01eada4842a7a88a20e9a8c6e65",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-gcov-tool-13": {
+    "hash": "f9e7ebd6ba155181700920edea4a9a8f3c85b182b3dc5d0086d6c06de934a413",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gcov-tool": {
+    "hash": "f9e7ebd6ba155181700920edea4a9a8f3c85b182b3dc5d0086d6c06de934a413",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-gcov-dump-13": {
+    "hash": "dda035f42cf47efc7605f7ee530fb1f0e26e47f866b29004a00ac50d53252e84",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gcov-dump": {
+    "hash": "dda035f42cf47efc7605f7ee530fb1f0e26e47f866b29004a00ac50d53252e84",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-gcov-13": {
+    "hash": "d00c09323e4fe3a5cb070f9e999f1518db37f54b7be01f69d16a686a02d6ec9c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gcov": {
+    "hash": "d00c09323e4fe3a5cb070f9e999f1518db37f54b7be01f69d16a686a02d6ec9c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-gcc-ranlib-13": {
+    "hash": "23dbeb73ecb2fe998d06528a42bede293b3a61ac825706385a0bc5f2e1f8cef2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gcc-ranlib": {
+    "hash": "23dbeb73ecb2fe998d06528a42bede293b3a61ac825706385a0bc5f2e1f8cef2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-gcc-nm-13": {
+    "hash": "5261e4e79979bb2ef6c0c830b5733530cbdcaf67125253f1865c1ff3494a8169",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gcc-nm": {
+    "hash": "5261e4e79979bb2ef6c0c830b5733530cbdcaf67125253f1865c1ff3494a8169",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-gcc-ar-13": {
+    "hash": "53d0b03c39542eb9ba8d119ab0a3dbed9ad98f03b673e5578f382bba66ffbb74",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gcc-ar": {
+    "hash": "53d0b03c39542eb9ba8d119ab0a3dbed9ad98f03b673e5578f382bba66ffbb74",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-gcc-13": {
+    "hash": "dc21472a2f0865001620971accab1bc5838774c668d7d7443bffdaa6929f3450",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-gcc": {
+    "hash": "dc21472a2f0865001620971accab1bc5838774c668d7d7443bffdaa6929f3450",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-g++-13": {
+    "hash": "5c84d1b6d35aae9e125a08c8e97fdae406734545d78405002333227aee1ac081",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-g++": {
+    "hash": "5c84d1b6d35aae9e125a08c8e97fdae406734545d78405002333227aee1ac081",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-elfedit": {
+    "hash": "b82df84281f8752e9d2ce0d3a75e5ece5ebe86e5a8cad99cb37a2990313312fb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-dwp": {
+    "hash": "d2097768837eae8fee1c5fcc3731d6f05a7a78f01ffc5bfe209bba45be03aa8c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-cpp-13": {
+    "hash": "c33b6312f260cd38d093a72b430195d13212563b97932e75e42a38d7388e28db",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-cpp": {
+    "hash": "c33b6312f260cd38d093a72b430195d13212563b97932e75e42a38d7388e28db",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/bin/aarch64-linux-gnu-c++filt": {
+    "hash": "27acaa845199ddca9268fb72b7f924f2032d8a3e864339890fa090bdcf0d187f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-as": {
+    "hash": "7d8c9ba6dcbb0f2cb87a28d470be73308f8dffba7be6a11384226ca28f2206e4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-ar": {
+    "hash": "29e3162aee43a5fc09642f2f47b3e48b4893097a28671ef2fe3c7af87c1bfa59",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/aarch64-linux-gnu-addr2line": {
+    "hash": "644ce4e7356312a0eec308fe70afb9da4bdae62c1a5b2cd4fa3bee25883777f0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/bin/[": {
+    "hash": "f21bd7b2ecabeec388430b131a33e26e1ef16291223f63cd7382b1bebe6613ad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/py3versions": {
+    "hash": "8b0eef6d34bd68477d81d89d8e6bf91d6a991cb5034351d564731aa013b6e7e7",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/pidof": {
+    "hash": "7cc77d6d070b63e53336eb1233f1d2ceb131d185c200f0043537bfc7d0e4699c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/pdb3.12": {
+    "hash": "8d2a36cb0c9a4d8eda57e1a4fe153fff2724570286ecf520648aee4fe7a4fff7",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/ld.so": {
+    "hash": "f572bd122e2b3b14d2f9d8d4345e1351fd9fbf26f9402e3e42ef36b65f833411",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/znew": {
+    "hash": "969931d9eadae06db92a01b00458aa43d86bdf3692020d6f10b0fb8d060e1f38",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zmore": {
+    "hash": "bb9ee270bee119238c74779fb5fa5cddc7939ec4923a22c5649bcb9aa7d70b76",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zless": {
+    "hash": "e29f317fc56ce49eb5bd1e938b7f87923b91b40e5516ec9146f678519330f6bb",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zgrep": {
+    "hash": "2f506d3547724df8e8dc9bdfa73bccb1a641b530fd5a40adc9b537f851d86b7f",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zforce": {
+    "hash": "61b3a0106c72648199611b79caf2e7a8c0800a8ef5745193cc0fa16455a79901",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zfgrep": {
+    "hash": "87ab5f4c7cb344e409d614d1a69cc156b3b1053d6ae0b59d8e2c2131f3e63e5a",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zegrep": {
+    "hash": "67ee7fadec7ea53b4c1f8cfc3c81427b29c0b1381e80b55642617620c84d0bcc",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zdump": {
+    "hash": "11c0d339a4df801f5a8af3502fd720aad1962b9babd29c078ea90dfea7e32efc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/zdiff": {
+    "hash": "1bcb10de5c01db497f845980ee4e79ec32f025443588a7410ba5001512a61ec9",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zcmp": {
+    "hash": "6e6da15f127e06d61cbdabb59d3ec9b28b8605178dbe2acf7d275aa6d22e2d0f",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/zcat": {
+    "hash": "f0b4d86b6a10064b7f2f41a452ab5437f61d4f17d8b1ab3488f3f345519f4f8d",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/ypdomainname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/yes": {
+    "hash": "b2d45f3663fea8c6439aca6484ff728ba83f75ca64dfc1118206866fcde7b96b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/xzmore": {
+    "hash": "e40b6cfbd6dcfd6fa46b721f7afb36efbbf3a8fbea1cd20f64b6123400f39306",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/xzless": {
+    "hash": "a25b3dee9826b993f4fe0043e6d3073c6658925c28afc303917d62b1cf465051",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/xzgrep": {
+    "hash": "e83ca59b0c0e5eb2170abc6d89a34980fd04891399a65ceea18d810301a275e3",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/xzfgrep": {
+    "hash": "e83ca59b0c0e5eb2170abc6d89a34980fd04891399a65ceea18d810301a275e3",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/xzegrep": {
+    "hash": "e83ca59b0c0e5eb2170abc6d89a34980fd04891399a65ceea18d810301a275e3",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/xzdiff": {
+    "hash": "551e26acd2c7d3f56ab6f43916cfcaafb96955eda66b656f1ed9a708f52e7667",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/xzcmp": {
+    "hash": "551e26acd2c7d3f56ab6f43916cfcaafb96955eda66b656f1ed9a708f52e7667",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/xzcat": {
+    "hash": "8731f928d16eacb3ef63ca3b8e577e75278aa9a4f2d3ff2e7a893a3cc10a9a69",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/xz": {
+    "hash": "8731f928d16eacb3ef63ca3b8e577e75278aa9a4f2d3ff2e7a893a3cc10a9a69",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/xargs": {
+    "hash": "e4d376e8f56a26f8e968566585c6cdbf593e5c77d271b5a16d85d449e57d5993",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/whoami": {
+    "hash": "b343d2897406079412602444fa770ab77883d10fe1a6377037c685e661a099c2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/who": {
+    "hash": "86241a04845582021c9b0ea00fce0556c89524c104a179ae4c751a63e3b95023",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/which.debianutils": {
+    "hash": "59e7cf8b9bd8711ae1aa6f7bbbd4132b61492409c3afe8e1505225efda1cb8f6",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/whereis": {
+    "hash": "79aa2dbd6d27258160b575b056e31a789435f8df8178e99d303cfe1dac12c767",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/wget": {
+    "hash": "3fd5c8d788f901b311adb83a16aebbcbc13b76a8a95906adde784c070bca545d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/wdctl": {
+    "hash": "53ca043534d84dbb6618aecb42de4d841b4fb682f6aadd79c18c86d2049050ee",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/wc": {
+    "hash": "62fc97aed460b9c4a328e6731f9869aa132d13bbf835caef1356e85234347e10",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/watchgnupg": {
+    "hash": "6064ccfadfc4f73f9da61c0026f31b416abdacffbae5f21665f8e9dfb05cd280",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/watch": {
+    "hash": "d498378ce59aed8f1c9713ccd7dd378d06532d5f37905ecabf2fbcc9bc5172a6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/wall": {
+    "hash": "a9aed499a72169b43a763b9be98e78b8c23667398107396fd5864358db202f01",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/w": {
+    "hash": "f83cfbccfb00e658088397fc002158b3fe21c643c22751f9cb9ca01baf3447b5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/vmstat": {
+    "hash": "73924192f6f599514e4fcf3c43456a5d1b921db57f3a25e36cfd2311090e872a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/vdir": {
+    "hash": "a466de12049b219b15846865e2f45d14c53798688196749b2ae7ad9c4d88cb9b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/utmpdump": {
+    "hash": "deec2617821dbce7b3b935526e48ccb167c893cba074cdf247ae167f7ae1a42e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/users": {
+    "hash": "2bd6f8366d9645d6bf036662dca68f91c157f71cd617dbdab768b25c7c15a90f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/uptime": {
+    "hash": "42164f8374ef9688afa1d3a261de1c89a7f6541ea494f49d0328f69cc00d0f43",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/update-alternatives": {
+    "hash": "0b0e9203320e1596735b10219f9863c303d107b062ed0798e663a904cd658d78",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/unxz": {
+    "hash": "8731f928d16eacb3ef63ca3b8e577e75278aa9a4f2d3ff2e7a893a3cc10a9a69",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/unshare": {
+    "hash": "b08d14640643ce753366d48928b93efb3bf345f0cd03e054346e23450328cf8c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/unminimize": {
+    "hash": "36a235214133e557df60d3a417df146fe113cf54b36c8757c4f15d6378cdc5dc",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/unlink": {
+    "hash": "0e6204f1ac42df0e51427aa98f40a48dbddd3ec1a03f03f09e15dd53cae17ef7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/uniq": {
+    "hash": "04693e64c265af6dffff2635c22185de181c8f88135f54b7a1bb0ee1accae314",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/unexpand": {
+    "hash": "989997f883cc4b4fde6522d9f182320fd830308e785ad6a87b1bf41cdc746bae",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/uncompress": {
+    "hash": "55c2f67ca4c3cca0ebac659f0075461dd671ec4937ecd6c71123bb49ed322ebd",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/uname": {
+    "hash": "c82a4cb57ddcf5320968bb33f7aa2c23f138e8363738dd3a28914c8a384da262",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/umount": {
+    "hash": "0c0b22af2632d8d5edb65ba87220e074e8a608437ff4a764601b6237e84c034b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/uclampset": {
+    "hash": "1cda9172791ad90c66fb765581fae2d8192efedd879adf46bf96d7073dad2d7c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tzselect": {
+    "hash": "0098833a1d94374c6318714324ac7803347067628088f1ee3e4a4d1b3c808607",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/tty": {
+    "hash": "e8d32a9d183696115d23c1f6423b18d645fcb43f21e9a37bd39b2c7fdba80c01",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tsort": {
+    "hash": "01a960199e77af3ef6bbb9befba8e23225b1a79f419ae545469ec1c17a19f7b3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tset": {
+    "hash": "115732ca8f1d17984e72b5efa8b019637d88e2d18c9827eda8dfa69b6985fdf8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/truncate": {
+    "hash": "12376283f26a05e8665bd1b1ae6b74d8cf1eee1a69e3e545008b21102643eee6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/true": {
+    "hash": "1353d91880f45ffc128b517d406aa7a22eb83de0a9ed76fec93c3909874989f6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tr": {
+    "hash": "bb1c5a0c1b56cd963b9d52e89f3bbc4dcfd51f28f93aa24fe2fe0605a27cfabc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tput": {
+    "hash": "4496ea2f48063f9e95665686643f6fbcb5cda40698a15f162d10f5e2fdad0591",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/touch": {
+    "hash": "c9b5e156e394ede6e9449d8800a3b9115cd3e1c70e318d33a1b0a46e7070aa11",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/top": {
+    "hash": "c87663a75421984791e955deb071cd233930a69dc5f2acbf89f71ed196c3f264",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/toe": {
+    "hash": "3d586092264127974f3b11204bde240f994e093d26a7a2f81a26a8057a1d17e2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tload": {
+    "hash": "5cfd3cb2a129708b64a60d0a871ca9c30efe615e47843f4a7730ad7a948e31f1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/timeout": {
+    "hash": "52c67910ffecb65d1d5172e01720145c54941aff91e7b3a11ab222c86fb425a8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tic": {
+    "hash": "5b35385bd95855f31a3cad4ab0912f79a0e644cb75d4c4bf2212bcd847ecf0dc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/test": {
+    "hash": "c95185771529c66cc141ccc38dbc31f0f7654e136e7e452cc430d68cfa6b0d1b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tempfile": {
+    "hash": "dad4dd9872307c09aeee6cc003815d7c58fd60364a5616b289e8526efdc1cbf6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tee": {
+    "hash": "eb03be6ca8edc2480e3b70ffb343e5e07d0dd37c8867837db649bdbc0c123998",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/taskset": {
+    "hash": "f7bef075f895f9565290d354f7b29a1a1b619677227b86625a13e1f4046fc2de",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tar": {
+    "hash": "867ff0dfd2d702cfebcff6a64eee5835c928fe359b9deced92e442211362d16d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tail": {
+    "hash": "48bae55381acf7e3df87f97b7c54d37f1b814cb61c8f1ebaf95a1b119130b47c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tac": {
+    "hash": "92994dc8a1e01337ae0c3c4afaa394c352a5e3ec3e758d4942853634abca6462",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/tabs": {
+    "hash": "a55319025832d9c07fe31531d708ca9e7538c898715209311d6a4247cbfc0aee",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sync": {
+    "hash": "b3ec26834d0c3e175b1503ba42c82b120c296246be5d5c4b535e795c9450efa8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sum": {
+    "hash": "1f96b7a5c6c8b0beb25f11945d43aaf9a9dba3e94895ceac351a7794809f1516",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/su": {
+    "hash": "ff820228691bb515f6213b17db494190b40afd373bc0ec0c53b0d1c826bacbad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/stty": {
+    "hash": "263a1cb9815fed1fec1dbb0de5e6682c256df14fd06c76ade824d391194aa41b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/strip": {
+    "hash": "17fd44230e5e4ea785bfa6997dbc6c7a6d09feec5a304e76890c975e2ab9edad",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/strings": {
+    "hash": "805ec62c58be7621eb9413087cd7ef3737c20a1ea5af76e5f761d8b7e086f2d2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/stdbuf": {
+    "hash": "81741c34dacced79189d3b801af2f37e5883a3a1455260289c27141de0638fdf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/stat": {
+    "hash": "3325d2affb7f9f4fee485b10cff2627d671e4cf9856254bb1b80fbc77c17da64",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sprof": {
+    "hash": "9f850566f8ee9e5da640952c489417d2d63de1140abfb34b25708baafc1956df",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/split": {
+    "hash": "ccbc25d89a3c0ade2d1723af69fa82e4fb9822adf7f374a29892a67e695afcf2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sotruss": {
+    "hash": "a9f655b63a10a39fddc69f781a06043055a1c8528600a1bbfd06b4db3b81bd62",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/sort": {
+    "hash": "7a9c9d10ad6b60c0fe7c4f7942842281b17db609c9380a2f2deef3eb8a5d940f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/snice": {
+    "hash": "644a8de8bea0bea81a0133fe81ec93d6ad5985b2b69e19fa24d6c52d414e1d7c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/sleep": {
+    "hash": "4a069d112561c6b5533ee0184aa2ee867be45176c6bb07d732bcde4e6ba58a89",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/slabtop": {
+    "hash": "136699d09efd98ea4660687cb18a442054016a1c51710491f90f0866928bc9f3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/skill": {
+    "hash": "644a8de8bea0bea81a0133fe81ec93d6ad5985b2b69e19fa24d6c52d414e1d7c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/size": {
+    "hash": "b131831942bf669e61b68c17a741707e92bfed9f72ead022ff5bcb3da41c191c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/shuf": {
+    "hash": "64eac3deadeef2a7b1f90f1aacfb9482fdc2c9a90f64902030ad4b373f670921",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/shred": {
+    "hash": "4ce44ce0676fbc1e8bf3ebec6030c2b4f6bb74937f850cb6debcdbf37b9a1a45",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sha512sum": {
+    "hash": "155740068718aeeeb8247ea85c09d58fc75561be5111050ff82b11a5e651bdc6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sha384sum": {
+    "hash": "8a1315ba8c0f5a03321dd572c471eacc633897b7793eba839da46b61afaea235",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sha256sum": {
+    "hash": "0d7b5c0cc4132d6a17b3a005f2949d0e2b16bbd7f43c35c9de251ef673742f19",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sha224sum": {
+    "hash": "3548ca93d47c19bcd56f9b371fa53dc6c777867911621a557d785c085ec9d4e8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sha1sum": {
+    "hash": "908027d3c4c5ac9340f7a5546cfe702a606ae6ef0cdbba368d09b8dc89bb09c6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sh": {
+    "hash": "c883d9c27228339580994a1d0ea960645368c7d1b960a712bd0c655860c2d0d7",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/sg": {
+    "hash": "e8be2a2bd7c015f6bf3f8e721878a844070d17cbbfe354f2d80918a578597d58",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/setterm": {
+    "hash": "a4b28b971657850ddd1a4835f6b1908bd3972be4e9ca9d8a0eefea8be0b21dfd",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/setsid": {
+    "hash": "ea8b059e496a6f73913429df56573cc3c42f42f497a8fafe1f28239e07a5971c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/setpriv": {
+    "hash": "b15b767a802ef07cc527acc0a2f4930da9dc9a78a5942ec568a23b6c8568a0f0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/setarch": {
+    "hash": "e5cc53b2e6e86b217f688b8ad1dd99aa6f6e7d12704538137c476009bb67d545",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/seq": {
+    "hash": "7a6475aa6cff5e372b0289354fe826b8fffc9ac75dd20bdb3b3845cf74cacfe3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sensible-terminal": {
+    "hash": "98bbedd54ce47886213d09ab622872e4fb1742e9ba325a0202cfb8e3705ac510",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/sensible-pager": {
+    "hash": "c1cc2231c552a691c0a7da73f9e79954cfa785921019385a2b7f1dedb4446940",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/sensible-editor": {
+    "hash": "3c92be6eb21bf661df4cc75caa3bd1d587378b313d981ec17af318532d00689b",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/sensible-browser": {
+    "hash": "0da2fd759bef3369bf3ff660ab0285525ac80836c5cc8adff977b0f714be2945",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/select-editor": {
+    "hash": "46ce6e3872a1807f83a958d647ededf626f3aab13ad4b078493358c59aa5b97e",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/sed": {
+    "hash": "875bbfa64ca563363629ce4aa4778e937e48ffc668562a798159095dcaf365be",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/sdiff": {
+    "hash": "661b67f524a61633eba317cbc21d691851841ef95f2dcf91f89d7f9997a11f13",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/scriptreplay": {
+    "hash": "2597b99eecec50eea0ad4df3bd597d6ec30c66778d27874c2195b65924a63336",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/scriptlive": {
+    "hash": "1a9ceb3768e6fed679ed789205ba023543e2dfe5d451217a7c7700721c9f3583",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/script": {
+    "hash": "d00980148b838dc2b04e219fb7935e92268e17acc0399ea8000bf5085ebc5273",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/savelog": {
+    "hash": "6a0f55fea1a81f1930c86f534fb5570785b2f12f3da49709e76c3148a89e0197",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/runcon": {
+    "hash": "71805d917684bd509666b83d09dea7d15b0497897ada14bee8f7f3d9cd23b068",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/run-parts": {
+    "hash": "a0bf35fb6e8053a4b9026090016d0e8d1e870705cde7c9f750d58445c4aa700d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/rpcgen": {
+    "hash": "c08bb44246dc702c11bc3f31b5994addacf62c520f28f00f10dd16c8b76a895f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/rmdir": {
+    "hash": "96bbb28f89e1941c06cbb256956fa90691e1ce37a3ef074f2d6ead2cad22166a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/rm": {
+    "hash": "2d9a633908ea48c163bb387102231d861702eb17d9df166124fea652b99aea21",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/rgrep": {
+    "hash": "0a8dd42a068115f058ae57f9f6347e1ef0ae2ffea89bf658b132974246577748",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/rev": {
+    "hash": "4a835f3bcbf699884524be951491c1e8a9592257fa3ffd71ab59f783a8c00915",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/resizepart": {
+    "hash": "57d2a6a96ebdd99faaa200c5ed8e1ddc5d308b9bbbdf77a59fc48557198b2aff",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/reset": {
+    "hash": "115732ca8f1d17984e72b5efa8b019637d88e2d18c9827eda8dfa69b6985fdf8",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/renice": {
+    "hash": "4e4f08f823b327cf1bc0b34dc58369676cc3ac6dc034e1565caccda71015f7b8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/rename.ul": {
+    "hash": "9c89c95e172fe553e26b4aff55a0de420e4d882e94d06c2cac57f3c74584283e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/realpath": {
+    "hash": "6cb72099f97d86ad4b6a05ffd81394c53caaa2e8e224e15bedec5f2ebd815996",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/readlink": {
+    "hash": "26f769dcbbff909ae5528f9e92ee5d536654edb78fe647a3a169c81ef4827c8f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/readelf": {
+    "hash": "4454c0325b55592a5d98b60dd35b287fc04bcbf2466e2b26b13b1e2ff4b9360d",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/rbash": {
+    "hash": "af955ef55333c8fc9c5aa50df91ad1a629d9a79a9afa125cd5e9629585f78015",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/ranlib": {
+    "hash": "613c6d8187b95a7292ef46c9a9f732ac23a197635ada4527312271b50aeef03d",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/python3.12-config": {
+    "hash": "973f18346d6b1e806a89f1340e7a29a8466e5524b90e28df2f6cb8334714c329",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/python3.12": {
+    "hash": "50d2b4d722d4b3b275e16d1d3b23457e5649428af598cc56f83c8544914e4690",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/python3-config": {
+    "hash": "973f18346d6b1e806a89f1340e7a29a8466e5524b90e28df2f6cb8334714c329",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/python3": {
+    "hash": "50d2b4d722d4b3b275e16d1d3b23457e5649428af598cc56f83c8544914e4690",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/pygettext3.12": {
+    "hash": "d6d87fa2841d71debfdec183c7df8752a759ca56af467248a79e2e192f80eda1",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/pygettext3": {
+    "hash": "d6d87fa2841d71debfdec183c7df8752a759ca56af467248a79e2e192f80eda1",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/pydoc3.12": {
+    "hash": "ddbcea7349aca28998c76624ac9b4a692b3edd4ab80c279e7d97a6aca813191a",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/pydoc3": {
+    "hash": "ddbcea7349aca28998c76624ac9b4a692b3edd4ab80c279e7d97a6aca813191a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/py3compile": {
+    "hash": "4ca3cf6f9fbb47571e11c86222f4f3952a22d87f5df37c060388e96b0ef00813",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/py3clean": {
+    "hash": "48c7d9e6a14a349beae906eae5fe8cac9a974bda7a40c3dc3b9e1163251eb250",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/pwdx": {
+    "hash": "92d622ec724bf1dafe937039cf8b8f3a489c59fcf1d401059a107e72087e0c58",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pwd": {
+    "hash": "76d792925a8dc7694c18c7fb84fc9cfc4b2e1aee58ec8388bc2aadfc6afa1a3a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ptx": {
+    "hash": "33c642568aab179c34e860ed7461cc52a566523bb68ec2fd024ef769699c4016",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ps": {
+    "hash": "3fa1c04e29647304817b1ffe9a7600dc80c879ea4c8a9302032799830e0c2133",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/prlimit": {
+    "hash": "b4201de819ebc3ad31b802562afd4ae7d36a0ef4df6e25c57758746ac81da37b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/printf": {
+    "hash": "d1aa1c0acfb1d71cdf2336443d7ce1cb1306d0a09bbec25029a06b6af63c3c11",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/printenv": {
+    "hash": "1674748467f3c47557efa0bc8a152892ef35d9f7947f33cf342d0715f59c7f4a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pr": {
+    "hash": "0d563c3e1e601645f2dbf549f35439016faace73b0554d383e7ceb9f1c219f30",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pmap": {
+    "hash": "1b22197a71a07653eef28c8dee7ee72358a4694b3b9d444b8c1543fd0e20c96e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pldd": {
+    "hash": "ee0a8e97c15473405d11fa702e7cf2ad0426483310557bb4952015dd15015987",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pkill": {
+    "hash": "62b85644146d2ef2a8441b25220e3b1ea8ab7303ae56a828af12cbd87d7fdb3b",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/pip3.12": {
+    "hash": "6d1f19b17ef3ab9b6d3532be2198766bb1709c83da6a6684152b8af1930da6fa",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/pip3": {
+    "hash": "6d1f19b17ef3ab9b6d3532be2198766bb1709c83da6a6684152b8af1930da6fa",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/pip": {
+    "hash": "6d1f19b17ef3ab9b6d3532be2198766bb1709c83da6a6684152b8af1930da6fa",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/pinky": {
+    "hash": "4769e01ce4683b3632ae251338db8ec73dda71e0988aad5e028ea6e539caa9bf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pinentry-curses": {
+    "hash": "4f8a668bd0db04683466dc31385c1ac6f317ce8f7dcc0262157b7238aae7a2b3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pidwait": {
+    "hash": "62b85644146d2ef2a8441b25220e3b1ea8ab7303ae56a828af12cbd87d7fdb3b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pgrep": {
+    "hash": "62b85644146d2ef2a8441b25220e3b1ea8ab7303ae56a828af12cbd87d7fdb3b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/perldoc": {
+    "hash": "d8bebeee62ce30574f40d53182b7fe17619e144233a7f7ddfa3e33ca34deccec",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/perl5.38.2": {
+    "hash": "5f274b9a603831fca29467293198baa1065b1ed4b27100829f81332c292315a1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/perl5.38-aarch64-linux-gnu": {
+    "hash": "ae280d4e10c6f6b7fe22592054e556ce7de43385802cd4e899549d6ffec00d42",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/perl": {
+    "hash": "5f274b9a603831fca29467293198baa1065b1ed4b27100829f81332c292315a1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/pdb3": {
+    "hash": "8d2a36cb0c9a4d8eda57e1a4fe153fff2724570286ecf520648aee4fe7a4fff7",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/pathchk": {
+    "hash": "cadb65f353269fcdf449c62f8a6132eff3e4eab7bd07b2f3ca88593a1c4563da",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/patch": {
+    "hash": "1b04b2a8dffbcfa9d75d17eb386a73f271415142d4e48baab2acfc10b1cca8f5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/paste": {
+    "hash": "ff2c7f722e86f6284e9eb10f3b06c1d775a7270b0f7382dd9edca4875bc997c0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/passwd": {
+    "hash": "8685741e7fc8089ac84764e55e7a1734e14658d7124d020c1f39f3d25fd8b0ae",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/partx": {
+    "hash": "572c08a940ca805d4cfc904b630fcc5794f47f3c128b2433ec52ec156d9c438f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/openssl": {
+    "hash": "f7c13833a1194aa2605a0564e0d04a533525a65c545a76c90719c41ef921f704",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/od": {
+    "hash": "0bf800c6041b239ea9fe51c7733cadeb900053cdd148c7c3166aca723090ee5a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/objdump": {
+    "hash": "6259dbdcb2f04ae27699e2cbda242acac9fab260a62f874ebc5078927caee362",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/objcopy": {
+    "hash": "706ca55a69bc22a1663b05bfb5dc70b125cba8bfb9c96e6948e87e2f7ecfb309",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/numfmt": {
+    "hash": "cea6aa19a86cf76c9aa8fa068a7dd05f5554e7375081a772a1c9bff784f19283",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/nsenter": {
+    "hash": "3be817a40e3ae2f7534dd68e330127726bfac5d9cb4d259ee32d48bfd629a84b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/nproc": {
+    "hash": "0817fe8b5936e71beeba8f4f8574c9056dade62ee8bd1f73344ae423931fb008",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/nohup": {
+    "hash": "27936dbd3ddd23408950b6090b26fa8ee39ba7e9d619a39b60ba84174dd0c21c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/nm": {
+    "hash": "c9b98b5bde93cb2264240b55d4af2b1a005b33474a74d057d638802fe27607e9",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/nl": {
+    "hash": "ad529af8b8a4dc2cd12897c71e4a276bd869e2120c49d4cd117d6410929791d2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/nisdomainname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/nice": {
+    "hash": "6286e44c91ac725f6beb848c97f03c8759e61186e10e0f755752498720092ddf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/newgrp": {
+    "hash": "e8be2a2bd7c015f6bf3f8e721878a844070d17cbbfe354f2d80918a578597d58",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/namei": {
+    "hash": "12bc803c9c5682a953c9c9787df317b2c341992f8c3362b07a6db5fc99efe4a6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mv": {
+    "hash": "819ab9ff7ba77fce6f650208333f821317ff2ee0a35a3e8c59d5f740c396df2f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mountpoint": {
+    "hash": "647c285f6c41542e6c3774fe2aca5d6ff40882cb353f56d587dc2d344ec16e12",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mount": {
+    "hash": "1953dc7dbbe6374d124d5c9c81a28795a6727d04a5ff155646d7bf19e9403f5c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/more": {
+    "hash": "ce02da5d8964b5cdc389406a5ccabaa7e80f9970301fc8f56f50ea6804ccc615",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mktemp": {
+    "hash": "e84165fd9f39d0319808e831e84943084788f41d86cdcc6afc6a4313ff61b7d9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mknod": {
+    "hash": "baba46ef839549689b0af01c40da4b713b4426183072a9ac4bde05db3bda7864",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mkfifo": {
+    "hash": "ce97bf378145c3d8a59fcbf3f4eb70bb913c3828fc3a974b43bd74821bf7e1d1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mkdir": {
+    "hash": "5bb41de66c90eb01f90b2a483f26665da2cc06754a0c8d2d670a84f7f8c2ce33",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/migrate-pubring-from-classic-gpg": {
+    "hash": "f9b2cce05ec1f3b8589e89691c3d22ea0ec9b9f179717e28344c5b402e8c8c02",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/mesg": {
+    "hash": "62eed4a18a218e768f216ab325cdbc536bc8bef99cc8b03ff9adcaaf86a0572b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/memusagestat": {
+    "hash": "f63ccf278289e046d2da45881f4fc2584dd4f0b38db845c7f17c32951e77785c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/memusage": {
+    "hash": "0ee52e96125019a93a2347082e92d00300c203d14ec0680516b6c3bdbbb1f0ae",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/md5sum.textutils": {
+    "hash": "3013cb8d14a9baf550b19b8b5839b3b8b1c5b2bd8e8798d1cdb84cf852cb2a52",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/md5sum": {
+    "hash": "3013cb8d14a9baf550b19b8b5839b3b8b1c5b2bd8e8798d1cdb84cf852cb2a52",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mcookie": {
+    "hash": "4cf732988eb3fb735a37da3d631638204d5966182a2ed4b7508ae9d1b63a337f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/mawk": {
+    "hash": "38a07fb3962f22f50f09ed60bb7cc945053f25cd48519b974e597c4ee7a97a0c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/man": {
+    "hash": "1150abfca60bce252e8a6a449719fec697aa8ac844ae330882a1618a78db05b7",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/make": {
+    "hash": "abbecc214fcadef6530d1cc137bde7ceb74cae3f6b992c7d10a8669a7314c7e0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lzmainfo": {
+    "hash": "25f5dc502bd0819296adb31c00a1543313c47ff27f7db8599ca9364191a23e28",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lto-dump-13": {
+    "hash": "b7136c6a7c99fbe2c57d6052797930d02f50a1d670b45f761e59dd773f27e6da",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/lto-dump": {
+    "hash": "b7136c6a7c99fbe2c57d6052797930d02f50a1d670b45f761e59dd773f27e6da",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/lspgpot": {
+    "hash": "aa7a7b1d982fc8de67cb90b9cefa984962a91efae153adb7e19d461742f7b1ba",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/lsns": {
+    "hash": "ad843a6908fe9dc365ed8de31816a0f9eb8ea7629d8709ce917d3ce6c7e6a385",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lsmem": {
+    "hash": "cef845937136f7a161b990eb6f2382e1cbf8ab6a7448c3958d1cf6a2f9fb5c0b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lslogins": {
+    "hash": "cc2cc44cebf125c6d9a2d591d945fcba53a533c4d2d2daf8bdf8e4fdbcdd1414",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lslocks": {
+    "hash": "419352977cdaf53ed0573e2e079f21eec65a83db962d2a4733748a8371387502",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lsipc": {
+    "hash": "51632544af4f2f608359731b0848f69aeca878bf9dd4b6aa6775cf2a5947b785",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lscpu": {
+    "hash": "817c7e135785c28779bd168d1250c0340ccf25adc670881c1700d2974dad41f2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lsblk": {
+    "hash": "088324aaedb8192ba54bcf87da4efa43f2cf1b0d6ef6fa548475fdbfe948e3ee",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lsattr": {
+    "hash": "cc7997da2d4bf3082c52ad35bb00ebf0cda13b36fb0cb64c181371a9b7a4b763",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ls": {
+    "hash": "14aec4ad11ed7971a16c95505c58a8c58edf08654057b8b26595977c35bceda6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/logname": {
+    "hash": "caddec6408199335ea3780e6468fd90e2b21bdf54bbc70f80a4ae2a0721d11d7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/login": {
+    "hash": "c7274f3267ed4b1a6f620c50022ccbcd3526e73d832e8487f48b9a90f6b9e59a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/logger": {
+    "hash": "d148bd639b4b27268dfc2c14307b912859954dcf96f21065c058d177edd5b232",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/localedef": {
+    "hash": "fa38e3a9d0f7c8f341d04c1cb7f5d63b5a7d63a2c16547c688e35b81652965f9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/locale-check": {
+    "hash": "4ed1b5e3ef576125da9fe4f2c9935853d4c3223e17831725927898d8c3a16419",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/locale": {
+    "hash": "d51dd281a281be2fa463c51ee8147c9b75329ff15c5909a6b2acb3a9cb326bcd",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ln": {
+    "hash": "453b16282ab1c1aa17bd492fb749322fb33ec0104f421c35a9fc9df9cf52da3d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/linux64": {
+    "hash": "e5cc53b2e6e86b217f688b8ad1dd99aa6f6e7d12704538137c476009bb67d545",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/linux32": {
+    "hash": "e5cc53b2e6e86b217f688b8ad1dd99aa6f6e7d12704538137c476009bb67d545",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/link": {
+    "hash": "35fb92d25213936bd915c1481290d0d431fdade69e1c91b8f92849b9024ec995",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ldd": {
+    "hash": "92dd57d131f12d85c5166e9a71664e0a26794b5e4ca79246bb6d39c9acc15d09",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/ld.gold": {
+    "hash": "210ec5ef893b80c3a2b186bb45b2dc90767bc01eada4842a7a88a20e9a8c6e65",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/ld.bfd": {
+    "hash": "524aef1a7cf8053e5d2384e07ba5e87ef3f8cac83ada4ffb31673dde075e930a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/ld": {
+    "hash": "524aef1a7cf8053e5d2384e07ba5e87ef3f8cac83ada4ffb31673dde075e930a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/lastlog": {
+    "hash": "5b7f450f259b044ad80187774777dfe645cd652e935d86bd4e258c58b2cd4f16",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/lastb": {
+    "hash": "13f1ecc70380a234b2f487b93690f4dbe1cb835da419ce5fe84fe9d966fe4c42",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/last": {
+    "hash": "13f1ecc70380a234b2f487b93690f4dbe1cb835da419ce5fe84fe9d966fe4c42",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/kill": {
+    "hash": "073d3e537f9659193d91b546d3dd58e077e2aef4b0dc5bb5b65220137a50a243",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/kbxutil": {
+    "hash": "0b817f27897549d5d4128c6a4e20f04d427424d141e22ac6c2497aa6f22587b3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/join": {
+    "hash": "f8d57fe6273aed7f0a10755d56e074d767c584ee415671efc8b35e88bfb17f82",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ischroot": {
+    "hash": "ca886bc4c52cf50b3239de26fed4da7ff1ae591cc075a581edc9f255462c1966",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ipcs": {
+    "hash": "9de06a9fca6668cd8b84bcecd88a33697fc98476012afeeed0118b896468a84f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ipcrm": {
+    "hash": "6737a5ed2c167004d2b16a810f086cff906353c80f21e84d513e2a590b2e0f31",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ipcmk": {
+    "hash": "e324ba7d6885e792b2e2d123bdf6a42902d7658795d643b89df82f837fe50530",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ionice": {
+    "hash": "b661d35d6e40ef5e435a407ad4fae4aa33202306690048f53eb59698881145ef",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/install": {
+    "hash": "d594ebd0bdc5a1c83091ef46d17be4f9db8f53d9976a2b5bb689fc413f1afbe5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/infotocap": {
+    "hash": "5b35385bd95855f31a3cad4ab0912f79a0e644cb75d4c4bf2212bcd847ecf0dc",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/infocmp": {
+    "hash": "17548b88d375f3b05a63c6894993092b0a77747d6457c4a9880f8cf2ba996e2d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/id": {
+    "hash": "ce2103736364a121f350e57917fc27cc9d09979387fa0eeef590e37c475b2de1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/iconv": {
+    "hash": "c17c93084c3898a2fecafe58b5e1dd0340e8fccc48f7f35a9d8fcdce704ca83c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/hostname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/hostid": {
+    "hash": "a4f87735b7cf5fce5df75fd0843529a7fa0b5810a7e69de98a0132f938c364ef",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/head": {
+    "hash": "c91e1374ea5fdc55c0bd433df2f3e9969277cfc4b489e2aa3640b34b33c6d10c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/hardlink": {
+    "hash": "26bf2f28f2460fe0899c8fbab63abb6b30f186c65fd4a88299d5cacf47789de0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gzip": {
+    "hash": "51641b277c149e1b1e33b4ff1debcdfe29c9520b5826ae693927eb7c16a182c4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gzexe": {
+    "hash": "ec1bf1611079caf2a981b570453d4b8b5b4a1efb20dd32138f393eb994b70fea",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/gunzip": {
+    "hash": "55c2f67ca4c3cca0ebac659f0075461dd671ec4937ecd6c71123bb49ed322ebd",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/groups": {
+    "hash": "1097a694dcddd3dde3317b254259ce5dd527d0a50e8835c17736359392e7196d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/grep": {
+    "hash": "fb7efa5f6b958b44258b08ab860b086aaa0446b8b50564b3d43367b2ba4ed407",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gprofng": {
+    "hash": "9f84ce0d46e25bfafd7b51cde36745e142d2193fa568de1ac8b2f662a70c298c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gprof": {
+    "hash": "4077fe64a75f0f55ff8ecc330fde1ab6df5f3adb43afff117bfabde7205d0989",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gpgv": {
+    "hash": "a7b1bc1a88927e6f5b30101c415c311aaa9810f51642c12a6b1a824a4c1df1fa",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpgtar": {
+    "hash": "bc05d5b72df63559c1a4b48c181188dc95c5707a228f9c9e5a02b84be6da0d58",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpgsplit": {
+    "hash": "90a63efcc4f6ecf6f2ab6c68de11f98c70b9fae32dc3cb8a6931edc14ca65bcc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpgsm": {
+    "hash": "2dc557e15d14cd13cc852f0a06a6d68365e28437680ae01b7d335661992c3b33",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpgparsemail": {
+    "hash": "1f7ace8b3d952492e468383597c42bf99bae855987d77db268ffbca691175ea1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpgconf": {
+    "hash": "c963223a000f287aa8ce6eb264dcd54614e51d5701952694ba73866a8f16e6f5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpg-wks-client": {
+    "hash": "8734a69c4c16259d8bf436effca1a610d6b6c8508b3c3ec667de602470b9bcfd",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpg-connect-agent": {
+    "hash": "e6206a01b83afa1b0ce9c594dbb08cdd650c1974214c7f171bf2b25d86704789",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpg-agent": {
+    "hash": "5bd7c61c431192d41478e288e6f5bba0287aa5e766b007db82d25f27c8b8cdd7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpg": {
+    "hash": "d0871bc0b26cf1308ace6f6fe800de2a4d914e9b8c67c02f9c1b6adbb778c41e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gpasswd": {
+    "hash": "a9ffc9491711b0e10a49328a39ea5d5fbcfa1b326224152fc95596373a5c6200",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gp-display-text": {
+    "hash": "1956637858111b8a2f234752615d475e8cf72a0c9566d8e5c1008c4c39cb69ad",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gp-display-src": {
+    "hash": "3bbd2a9b7362c28116f211ffa347712de1c4623f8376583c27e42ecadc326376",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gp-collect-app": {
+    "hash": "1325d7c9cd5014083ca732698c5efa98f6b1bc7e994fdaf1e6302cb030c53b4d",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gp-archive": {
+    "hash": "92b3e283618ef7767fe97120dd038ef5944277550c3f9071abffda1c18b2bdc5",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gold": {
+    "hash": "210ec5ef893b80c3a2b186bb45b2dc90767bc01eada4842a7a88a20e9a8c6e65",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gmake": {
+    "hash": "abbecc214fcadef6530d1cc137bde7ceb74cae3f6b992c7d10a8669a7314c7e0",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/getopt": {
+    "hash": "c348f7a786c636254695bd062024ea619e7a0c02c5fe26ff654bbca4b37c1abf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/getent": {
+    "hash": "c648a61a5992259d8ea8c1a81d7593d907bb476375caed87751fe8d790e90637",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/getconf": {
+    "hash": "08f584b44eda52601e2c2196ebe5e5dcf5537c747b2df7c4c0b984d3b7552919",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gencat": {
+    "hash": "b6103ab3baa4aa8140e1948cfa59139d04add529a6d7ea754b425824749924c7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/gcov-tool-13": {
+    "hash": "f9e7ebd6ba155181700920edea4a9a8f3c85b182b3dc5d0086d6c06de934a413",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcov-tool": {
+    "hash": "f9e7ebd6ba155181700920edea4a9a8f3c85b182b3dc5d0086d6c06de934a413",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcov-dump-13": {
+    "hash": "dda035f42cf47efc7605f7ee530fb1f0e26e47f866b29004a00ac50d53252e84",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcov-dump": {
+    "hash": "dda035f42cf47efc7605f7ee530fb1f0e26e47f866b29004a00ac50d53252e84",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcov-13": {
+    "hash": "d00c09323e4fe3a5cb070f9e999f1518db37f54b7be01f69d16a686a02d6ec9c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcov": {
+    "hash": "d00c09323e4fe3a5cb070f9e999f1518db37f54b7be01f69d16a686a02d6ec9c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcc-ranlib-13": {
+    "hash": "23dbeb73ecb2fe998d06528a42bede293b3a61ac825706385a0bc5f2e1f8cef2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcc-ranlib": {
+    "hash": "23dbeb73ecb2fe998d06528a42bede293b3a61ac825706385a0bc5f2e1f8cef2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcc-nm-13": {
+    "hash": "5261e4e79979bb2ef6c0c830b5733530cbdcaf67125253f1865c1ff3494a8169",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcc-nm": {
+    "hash": "5261e4e79979bb2ef6c0c830b5733530cbdcaf67125253f1865c1ff3494a8169",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcc-ar-13": {
+    "hash": "53d0b03c39542eb9ba8d119ab0a3dbed9ad98f03b673e5578f382bba66ffbb74",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcc-ar": {
+    "hash": "53d0b03c39542eb9ba8d119ab0a3dbed9ad98f03b673e5578f382bba66ffbb74",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcc-13": {
+    "hash": "dc21472a2f0865001620971accab1bc5838774c668d7d7443bffdaa6929f3450",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/gcc": {
+    "hash": "dc21472a2f0865001620971accab1bc5838774c668d7d7443bffdaa6929f3450",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/g++-13": {
+    "hash": "5c84d1b6d35aae9e125a08c8e97fdae406734545d78405002333227aee1ac081",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/g++": {
+    "hash": "5c84d1b6d35aae9e125a08c8e97fdae406734545d78405002333227aee1ac081",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/free": {
+    "hash": "75f10d9f7265e2d7aa3a422c609315a30cf5befbd81cf61d5506b247d57c3371",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/fold": {
+    "hash": "290ff4d46ce8ea8bd79f224a9c7712013786ed4d5d4a6bb775bad05ce99dd113",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/fmt": {
+    "hash": "d38a2135cbdf5b9ac801860dacae4757eed81cb8ad029ead82eaa03b4c912bf2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/flock": {
+    "hash": "428d7ca8a282308d19edf75dee37bb7f27955882bb05918a87c53b0f1242af53",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/findmnt": {
+    "hash": "128f5812561a71888b5e62d52dadb198e107d76af76c13f7fa77d8ef813bd590",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/find": {
+    "hash": "1ee9e96c55e9d3551cebb991882087c5b21d18c4b4ead73203ca84ab54940ce1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/fgrep": {
+    "hash": "f1bdb63da98989d55e56cef651139f70448d4c8f6ea40bb02610be439e29bf0c",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/false": {
+    "hash": "ebffa924a1b101acc5e0f8a0a97eab0a0be92fa03d78837e81333037332e331f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/fallocate": {
+    "hash": "27c679234ebcf6b21b70febcf6511a9790c14a55fb7d99e1e2b6382b4d2d9152",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/fakeroot-tcp": {
+    "hash": "4e7d2de6d4b2a5bd9303c6ee3ef617f5949aefcb4a336d46699b4b7263cb7205",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/fakeroot-sysv": {
+    "hash": "6780c1bbc5780d0804c609d8aabf4c59f34cdb4fa1c865abfdb002b938d90a9f",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/faked-tcp": {
+    "hash": "42d2b2de9ace2723f7419b06ba1370fe33bb8b189804e8bdca8de577fa0775a5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/faked-sysv": {
+    "hash": "66e5f37ee9d4e1059d41fa70cbacd1b9998898d69a381379efa93be85c79b8de",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/faillog": {
+    "hash": "eb028bfd65a96a0b80e80c0fca3a696d26442764ded26bb7e33ec0ee0d4d51a2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/factor": {
+    "hash": "a1b808e90385c3c8f894aade9edc39d3b1478b548d713f59a443266701ea85ba",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/expr": {
+    "hash": "a8b4748989355949fb4d3e8509c2c4db412c648395f7f8b2a3c6e46f740186f6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/expiry": {
+    "hash": "7aea9e8f2a8eb693f1b4dcb0fc4d02d6399960ff9f854ace890b0e091c6452e6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/expand": {
+    "hash": "e07391b3ec906301bbd2ea79132019fbeaac76d2a7cd35b7eae02a3f656ba159",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/env": {
+    "hash": "07003568de4fa95c5cd254b7b03cda14c8898709894f9b481ecea051f3245bec",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/elfedit": {
+    "hash": "b82df84281f8752e9d2ce0d3a75e5ece5ebe86e5a8cad99cb37a2990313312fb",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/egrep": {
+    "hash": "10caa507f39367738ca977a5f2014406159064b072dbade0c0c23a40597f66da",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/echo": {
+    "hash": "d389930dc6d14170ba44a13ed573195ec766d867587b7be5602fb54fa6f8250b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dwp": {
+    "hash": "d2097768837eae8fee1c5fcc3731d6f05a7a78f01ffc5bfe209bba45be03aa8c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/du": {
+    "hash": "5fbc41316b6645b4e15efecaf5c9a849f4c0748053c00effb6d078a9c5f82362",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dpkg-trigger": {
+    "hash": "dad0bbc64896af67b347bc2ff1eb06d564f2423b016271db0094fd4c8d996dfd",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dpkg-statoverride": {
+    "hash": "9cb1a4dc05bdf8b259759cca47e4b377db4d5165608579b3c482f8530500037d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dpkg-split": {
+    "hash": "7273d8519fa8792eeaeaf969fd5ab27a49cc2497164a65e82fc9dce3c6e6376d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dpkg-realpath": {
+    "hash": "209be6ae092e387589b11752c165e943f0c8d6e940694025d5cd41df4cb49642",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/dpkg-query": {
+    "hash": "60594d4de9dbc2b7a92f5ac7f42f3b4346eba214c0c49eb824f0e55324a05cfc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dpkg-maintscript-helper": {
+    "hash": "c1ebe2d1281240872a38dd16dcaea57d48a66978f500eeeca58689ae006ca342",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/dpkg-divert": {
+    "hash": "f729d92f9a2a9815e54936b3d8bfdb16d62b546b517e5f0d3b6de4fc737d4e78",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dpkg-deb": {
+    "hash": "0c35bf1c58658a42041962d4ea193b74df553211eab773d8f9bbf30816c5adac",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dpkg": {
+    "hash": "5f71e93b269c991f3ffed4309a599ea5e20567b5f6a6c43cbf45b6f2ba6d363a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/domainname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/dnsdomainname": {
+    "hash": "529801b643662701c07a120d133850a3a1d407fd0edd8390b3f2db759715eb8f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/dmesg": {
+    "hash": "95c0a5183f57f9ab0787eec2b83154f86d42ba16a8a6b84800f4a1d4bc778f9f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dirname": {
+    "hash": "024b83d2a99943189341de424dc8a671fa4ce3a54f9f28a12088054b32d293cf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dirmngr-client": {
+    "hash": "67a7d2dfad417fc2d49fb362fc168a65ecab39c27ccd4eb3d16520629d9ef5e8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dirmngr": {
+    "hash": "28e20fb6faa3c908b61b1d3dd905af7e467a85c6eb37b3bbe9d02d491f13335a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dircolors": {
+    "hash": "08987c90f06531206b811af6fd5634f2b1d1e26f10f0d8e690a6e334e6f6a33e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dir": {
+    "hash": "f61089675fb6427633246d4e17f8b8a1d9ba20f052aa24ce43cb620585bc9ec0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/diff3": {
+    "hash": "9c245bf3c888d25e0befabec6032d48a87e61e70d19e822558a1a6041b261b3e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/diff": {
+    "hash": "8a4e71dc45f025517c4df4bb4ff97e671754dbe6eb365f71cfbb57c6aad3cf20",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/df": {
+    "hash": "525d6e59c39f134fa6fe614bee5f0638c332b403163b83c5878620db540c60e6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/delpart": {
+    "hash": "0a41a8ef32ed8b170adb3f44e2beaf98c0aed1bd01861d132e9f7d82789ac3f1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dd": {
+    "hash": "4fb68bc735dfe7e3d705aa28e42e25cd900ad3482d9a92b4d5cc99e6b7dae488",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/date": {
+    "hash": "ea27d35746fd20a4029ea9ac3b7370f9439b53493b6004b9d7f88525eecd112b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/dash": {
+    "hash": "c883d9c27228339580994a1d0ea960645368c7d1b960a712bd0c655860c2d0d7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/cut": {
+    "hash": "5f6a0bba9eaf1068e6a51fdd2a6b82deaffcb2aaa43f48ab180ff08227a361e5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/csplit": {
+    "hash": "28e41a435c71349918642baafa666757f595391048e717ad707e801c85386e3c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/cpp-13": {
+    "hash": "c33b6312f260cd38d093a72b430195d13212563b97932e75e42a38d7388e28db",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/cpp": {
+    "hash": "c33b6312f260cd38d093a72b430195d13212563b97932e75e42a38d7388e28db",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/cp": {
+    "hash": "ce2936220ea04c2e3f3e60e91246ddd8987ad4aff99f3466cefb1005beb19cb7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/comm": {
+    "hash": "e915f8213a2e6c795f0542dd5a8619b4a6e4ea3bb6ff024d164b2e3c532067f9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/cmp": {
+    "hash": "e7a3863a965c20d9b4beaad4736ff4406108bb88ba2d09a122c931ca246a0db4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/clear_console": {
+    "hash": "22f0ee4504073fb21f9554b7190c68240840d27738113f2943e7c3b3f2676034",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/clear": {
+    "hash": "b9694f265c3a848c7ea26df77f88355b08f4b09f0bbaab94b6601b307f9a8f89",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/cksum": {
+    "hash": "57c1c56d011d5b6dee8a75e671435c005acd21da940fcf9c94ca07d309aac3e2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chsh": {
+    "hash": "bd0c486a0f316d99405abbc7553260fbb9611293ec2239f95d760dbf4224a6fb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chrt": {
+    "hash": "80facbefdc10ba67a5145cbbd69ec3bd631b953f9160ccd786a54752a6ae4859",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chown": {
+    "hash": "304a850ecc70c05d9f09bf13f967e15e207205a1e22c9913895899058f2f0ce5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/choom": {
+    "hash": "67667432392e3558ccaa4120d85ec0803c8a7ea14e06fbf58f14276020b15b49",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chmod": {
+    "hash": "46ea3767cc9457255964999b7887c384f1b48351cb38df251e2f612a6c819284",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chgrp": {
+    "hash": "e88b1226cd5759358194e559b5ebc730f59b9d1cfa9b64194b93b9d9dc65be37",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chfn": {
+    "hash": "ad99bfbcedc731883446b2402a3ac51603d3d2d21daec02b11e9c84db5ed7e96",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chcon": {
+    "hash": "ce9dd941710133c99bac15b504581a651863e7934ba36405fd97533481b14dce",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chattr": {
+    "hash": "58650d7f80deb4e41f4af258c364402acd2a113cb3bdf34fb4d8909219c090f7",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/chage": {
+    "hash": "c47a9d4e8b9cc11124a660f8d4b5e4dd6d42e9059f9fcc925a19014b69418983",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/cat": {
+    "hash": "a863af24b73420272dec4d15e5c5228362a074b802b73679a6a2c56e8141fc67",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/captoinfo": {
+    "hash": "5b35385bd95855f31a3cad4ab0912f79a0e644cb75d4c4bf2212bcd847ecf0dc",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/c99-gcc": {
+    "hash": "5d3a3621b0f1272264a4d37e379300f2495aabef997eb12c2f8b48cf16d01366",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/c89-gcc": {
+    "hash": "999b40b67f690638f601d76b756d529dd40a4325f42dfd9fd2e629ad0a91947c",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/c++filt": {
+    "hash": "27acaa845199ddca9268fb72b7f924f2032d8a3e864339890fa090bdcf0d187f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/bzmore": {
+    "hash": "0e7ca63849eebc9ea476ea1fefab05e60b0ac8066f73c7d58e8ff607c941f212",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/bzless": {
+    "hash": "0e7ca63849eebc9ea476ea1fefab05e60b0ac8066f73c7d58e8ff607c941f212",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/bzip2recover": {
+    "hash": "b9687b2a2f5752abcefb62ea70161005f5debc0cb7a1273fb27ff369aee348fb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/bzip2": {
+    "hash": "7127ceac592356c5ed26e22aa3d21b75b397276553077910e2ae20c1a950e45f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/bzgrep": {
+    "hash": "3300749d903f145a8815c07fa1389dba04268fee1fec97ca1f01abf07ac5ee04",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/bzfgrep": {
+    "hash": "3300749d903f145a8815c07fa1389dba04268fee1fec97ca1f01abf07ac5ee04",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/bzexe": {
+    "hash": "bd3ab362765b5313aef3bdd1845ef4743f33ce98ab970b045d872a2cb4536951",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/bzegrep": {
+    "hash": "3300749d903f145a8815c07fa1389dba04268fee1fec97ca1f01abf07ac5ee04",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/bzdiff": {
+    "hash": "d115316919735ea43b057063dad2609b05051a11f3819291a403ecceb55ba102",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/bzcmp": {
+    "hash": "d115316919735ea43b057063dad2609b05051a11f3819291a403ecceb55ba102",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/bzcat": {
+    "hash": "7127ceac592356c5ed26e22aa3d21b75b397276553077910e2ae20c1a950e45f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/bunzip2": {
+    "hash": "7127ceac592356c5ed26e22aa3d21b75b397276553077910e2ae20c1a950e45f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/bashbug": {
+    "hash": "a676ca94526cfba4eeb6f743406d0a650e48567bd4fbcb77c9326a00c19bef4b",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/bash": {
+    "hash": "af955ef55333c8fc9c5aa50df91ad1a629d9a79a9afa125cd5e9629585f78015",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/basenc": {
+    "hash": "700da7ecbbba8db65f414f5870bc9d1fc8c7bf23626987bb20574cb9174f69d5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/basename": {
+    "hash": "675ec355c187ef4ac9e0a1ca0ac8df6c87e456f191b24c4983444ba5da2b457e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/base64": {
+    "hash": "3da7d10190ed45716720d68cd1693aa57149abceb3049afd8053863fe7266cb4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/base32": {
+    "hash": "32372556830318f636708deaa3bfa08e0c7b75abc2aded0b53b0763a89acc787",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/b2sum": {
+    "hash": "a089457f7c16ec97b09dde58b1bc97fbb37942c9d7741ef742ebee697261053b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/as": {
+    "hash": "7d8c9ba6dcbb0f2cb87a28d470be73308f8dffba7be6a11384226ca28f2206e4",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/arch": {
+    "hash": "4b03b46f93f0767e05135171ef4209588ff5647e09b133042bf9f0adc46f78ad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/ar": {
+    "hash": "29e3162aee43a5fc09642f2f47b3e48b4893097a28671ef2fe3c7af87c1bfa59",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/apt-mark": {
+    "hash": "847f7abe00572ea4c136225a231cd42a56a2513e2c170f5fa174a0dd70b1576f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/apt-key": {
+    "hash": "45ec8c948cb0f17b38f27b4d8235596b17ece3b7eea5afcbb3be8b1ee5a98c77",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/apt-get": {
+    "hash": "72a25a79b0549eddd159182c427e9f65a60a2e393232524687b7cbe9b163232d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/apt-config": {
+    "hash": "2e791791b1149da102b375b36915fc5902f450e05f6fe1711f593a56223ee319",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/apt-cdrom": {
+    "hash": "8c7f4ad4f4171b24238e18659447cc3cb7777d13b44bb6b7569d9a0e54013ded",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/apt-cache": {
+    "hash": "86961892a2a0f6d3b70234b334fcfaaccc2f0c015924d43101647553856f750d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/apt": {
+    "hash": "25091d790a7f2e44a0df654d985bb555976e0cfb54eade2a7cb81f81d7c45345",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/addr2line": {
+    "hash": "644ce4e7356312a0eec308fe70afb9da4bdae62c1a5b2cd4fa3bee25883777f0",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/addpart": {
+    "hash": "91a9265403e998f3875cfa0e4d925eae2c8ec7a7ee61fbd8f238ada58bdda82b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-strip": {
+    "hash": "17fd44230e5e4ea785bfa6997dbc6c7a6d09feec5a304e76890c975e2ab9edad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-strings": {
+    "hash": "805ec62c58be7621eb9413087cd7ef3737c20a1ea5af76e5f761d8b7e086f2d2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-size": {
+    "hash": "b131831942bf669e61b68c17a741707e92bfed9f72ead022ff5bcb3da41c191c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-readelf": {
+    "hash": "4454c0325b55592a5d98b60dd35b287fc04bcbf2466e2b26b13b1e2ff4b9360d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-ranlib": {
+    "hash": "613c6d8187b95a7292ef46c9a9f732ac23a197635ada4527312271b50aeef03d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-python3.12-config": {
+    "hash": "973f18346d6b1e806a89f1340e7a29a8466e5524b90e28df2f6cb8334714c329",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/bin/aarch64-linux-gnu-python3-config": {
+    "hash": "973f18346d6b1e806a89f1340e7a29a8466e5524b90e28df2f6cb8334714c329",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-objdump": {
+    "hash": "6259dbdcb2f04ae27699e2cbda242acac9fab260a62f874ebc5078927caee362",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-objcopy": {
+    "hash": "706ca55a69bc22a1663b05bfb5dc70b125cba8bfb9c96e6948e87e2f7ecfb309",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-nm": {
+    "hash": "c9b98b5bde93cb2264240b55d4af2b1a005b33474a74d057d638802fe27607e9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-lto-dump-13": {
+    "hash": "b7136c6a7c99fbe2c57d6052797930d02f50a1d670b45f761e59dd773f27e6da",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-lto-dump": {
+    "hash": "b7136c6a7c99fbe2c57d6052797930d02f50a1d670b45f761e59dd773f27e6da",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-ld.gold": {
+    "hash": "210ec5ef893b80c3a2b186bb45b2dc90767bc01eada4842a7a88a20e9a8c6e65",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-ld.bfd": {
+    "hash": "524aef1a7cf8053e5d2384e07ba5e87ef3f8cac83ada4ffb31673dde075e930a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-ld": {
+    "hash": "524aef1a7cf8053e5d2384e07ba5e87ef3f8cac83ada4ffb31673dde075e930a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-gprofng": {
+    "hash": "9f84ce0d46e25bfafd7b51cde36745e142d2193fa568de1ac8b2f662a70c298c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gprof": {
+    "hash": "4077fe64a75f0f55ff8ecc330fde1ab6df5f3adb43afff117bfabde7205d0989",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gp-display-text": {
+    "hash": "1956637858111b8a2f234752615d475e8cf72a0c9566d8e5c1008c4c39cb69ad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gp-display-src": {
+    "hash": "3bbd2a9b7362c28116f211ffa347712de1c4623f8376583c27e42ecadc326376",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gp-collect-app": {
+    "hash": "1325d7c9cd5014083ca732698c5efa98f6b1bc7e994fdaf1e6302cb030c53b4d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gp-archive": {
+    "hash": "92b3e283618ef7767fe97120dd038ef5944277550c3f9071abffda1c18b2bdc5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gold": {
+    "hash": "210ec5ef893b80c3a2b186bb45b2dc90767bc01eada4842a7a88a20e9a8c6e65",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcov-tool-13": {
+    "hash": "f9e7ebd6ba155181700920edea4a9a8f3c85b182b3dc5d0086d6c06de934a413",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcov-tool": {
+    "hash": "f9e7ebd6ba155181700920edea4a9a8f3c85b182b3dc5d0086d6c06de934a413",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcov-dump-13": {
+    "hash": "dda035f42cf47efc7605f7ee530fb1f0e26e47f866b29004a00ac50d53252e84",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcov-dump": {
+    "hash": "dda035f42cf47efc7605f7ee530fb1f0e26e47f866b29004a00ac50d53252e84",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcov-13": {
+    "hash": "d00c09323e4fe3a5cb070f9e999f1518db37f54b7be01f69d16a686a02d6ec9c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcov": {
+    "hash": "d00c09323e4fe3a5cb070f9e999f1518db37f54b7be01f69d16a686a02d6ec9c",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcc-ranlib-13": {
+    "hash": "23dbeb73ecb2fe998d06528a42bede293b3a61ac825706385a0bc5f2e1f8cef2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcc-ranlib": {
+    "hash": "23dbeb73ecb2fe998d06528a42bede293b3a61ac825706385a0bc5f2e1f8cef2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcc-nm-13": {
+    "hash": "5261e4e79979bb2ef6c0c830b5733530cbdcaf67125253f1865c1ff3494a8169",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcc-nm": {
+    "hash": "5261e4e79979bb2ef6c0c830b5733530cbdcaf67125253f1865c1ff3494a8169",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcc-ar-13": {
+    "hash": "53d0b03c39542eb9ba8d119ab0a3dbed9ad98f03b673e5578f382bba66ffbb74",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcc-ar": {
+    "hash": "53d0b03c39542eb9ba8d119ab0a3dbed9ad98f03b673e5578f382bba66ffbb74",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcc-13": {
+    "hash": "dc21472a2f0865001620971accab1bc5838774c668d7d7443bffdaa6929f3450",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-gcc": {
+    "hash": "dc21472a2f0865001620971accab1bc5838774c668d7d7443bffdaa6929f3450",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-g++-13": {
+    "hash": "5c84d1b6d35aae9e125a08c8e97fdae406734545d78405002333227aee1ac081",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-g++": {
+    "hash": "5c84d1b6d35aae9e125a08c8e97fdae406734545d78405002333227aee1ac081",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-elfedit": {
+    "hash": "b82df84281f8752e9d2ce0d3a75e5ece5ebe86e5a8cad99cb37a2990313312fb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-dwp": {
+    "hash": "d2097768837eae8fee1c5fcc3731d6f05a7a78f01ffc5bfe209bba45be03aa8c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-cpp-13": {
+    "hash": "c33b6312f260cd38d093a72b430195d13212563b97932e75e42a38d7388e28db",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-cpp": {
+    "hash": "c33b6312f260cd38d093a72b430195d13212563b97932e75e42a38d7388e28db",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/bin/aarch64-linux-gnu-c++filt": {
+    "hash": "27acaa845199ddca9268fb72b7f924f2032d8a3e864339890fa090bdcf0d187f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-as": {
+    "hash": "7d8c9ba6dcbb0f2cb87a28d470be73308f8dffba7be6a11384226ca28f2206e4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-ar": {
+    "hash": "29e3162aee43a5fc09642f2f47b3e48b4893097a28671ef2fe3c7af87c1bfa59",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/aarch64-linux-gnu-addr2line": {
+    "hash": "644ce4e7356312a0eec308fe70afb9da4bdae62c1a5b2cd4fa3bee25883777f0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/bin/[": {
+    "hash": "f21bd7b2ecabeec388430b131a33e26e1ef16291223f63cd7382b1bebe6613ad",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/zramctl": {
+    "hash": "2f5e27d14aa2cb175bbb4f0baf19381487faa77c7e7712878dfcfd7bde7532eb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/zic": {
+    "hash": "d22584c8fa3c6bcf9e584673af1baaf03a9d2a8214d46a3756482d7ad7569af8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/wipefs": {
+    "hash": "45c95f3dfe48968ebf89e46454b83ac6547c5377ccd3a15728782bb6e53be62c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/vipw": {
+    "hash": "eb64921cfd43e32855284031bdb50a27a51ddc71f1dbf4e79d504159822d416f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/vigr": {
+    "hash": "eb64921cfd43e32855284031bdb50a27a51ddc71f1dbf4e79d504159822d416f",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/usermod": {
+    "hash": "ae0fc5ec9ddc70751b25e262e4986f9147acb5d5fa5dfdf0093cc7752037410b",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/userdel": {
+    "hash": "ec1873ad2ee1b01f4089ba2136f0939b7274fbdef4a7940a08694a6176f00e78",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/useradd": {
+    "hash": "b23ce975fd7ba8040e1782763f0475bd4bb3d5937461dbdeb816ceba10f9f8aa",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/update-shells": {
+    "hash": "0079738d21220c98b819c31f86e96d595be427115ef55c7b5c1e7c78afc3104d",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/update-passwd": {
+    "hash": "f900d9ad785c93f197770dee7d40fbef13da7a7171947c76e229eafc7daad79d",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/update-ca-certificates": {
+    "hash": "e4c6e910eab5ab006fc1c3cc4d7efd782b1a07ec083847383e27ea5fffbfab4d",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/unix_update": {
+    "hash": "63f0a9752d1f0de3e5423e41c40c3b0e966b31d5388484ed8433fa10c7b52998",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/unix_chkpwd": {
+    "hash": "a5a5c3fe019f02ff82b115cb7219793db9f6194c12bafb4ebbdb0bb6522cf597",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/tune2fs": {
+    "hash": "3d1a5087c9b930d2f0c1e6f24a734ce34ef4fa64eabdccfe1ca1205024523df5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/tarcat": {
+    "hash": "4307aa7cc97a4db32a674ad32f893b251188903cafa6d5266c813fc5c9ea755e",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/sysctl": {
+    "hash": "343a8c915b7305ea6d17c4777dd399282920a239a8f549e31339a164376da183",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/switch_root": {
+    "hash": "7ee532782100ea6566d776d3dcbf1e46918220ce3b90bc6d1ba6bf146fd16f45",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/swapon": {
+    "hash": "5dd27885936f1873af9f6b08f285ceb5d96d94f976b9b19eaf3c1f92eec39025",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/swapoff": {
+    "hash": "18ee41e9c952b1ae1aefc80ac216d1ce84e31950182525daa34a77109db1ea92",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/swaplabel": {
+    "hash": "32413f459ac339598447e1972b52e7e2547bcae2e498fbc09965c6e47ca5a4f3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/sulogin": {
+    "hash": "58bdabacc042887bbf4e1fd96b2380410bf26d3b7878ae482196dce132c35e58",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/start-stop-daemon": {
+    "hash": "6b40d421760a3fffb3f66ea1a7446cfcff85a495da9d6642847ebf2d02112393",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/shadowconfig": {
+    "hash": "d8d3130436613e44fbce44c4ebdc84cf73ea535f9d0882973bee600dcf549caf",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/service": {
+    "hash": "4fee72f9c3405585048dbe085313ea5541a8ca03a924abefa1d762859c713163",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/runuser": {
+    "hash": "78a9327f64d2abf58e66a79246401536981b8649f529a930e170342d43b59dda",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/rtcwake": {
+    "hash": "e6d428a5c0e73e419a8d6390483dbe5855fd646254498ad8a932c87384293ae5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/rmt-tar": {
+    "hash": "d3039b65ef620a373dc63619b7302f4fd5986f1d215f13ff8dc95fa2aa12861e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/resize2fs": {
+    "hash": "e742981c302ad5efec590381e22910180447052f0b5eb6b999c16a4ca6da68d9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/remove-shell": {
+    "hash": "cb2689259c4a8ccb17d885be93607cfe75f812fa393fe610d343d8d928925328",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/readprofile": {
+    "hash": "d8bad77f803790207a79bd9f8bad776c80b5117c4e3bb777ad0e3aea2dc6f7f9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/pwunconv": {
+    "hash": "fa2561d87e808f56647347183d004ab3fe3d00f3457401b3cc6f1df4e2cac6f6",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/pwhistory_helper": {
+    "hash": "f1d6c6df404416752ac3e0aee145e7e64fe74c3167c361df92885396519eb416",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/pwconv": {
+    "hash": "1b3e4d9eb16c8a38c1e6b23a869a7fd8d0bcfe8c941d3edf72556cb943933c6f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/pwck": {
+    "hash": "c516eeea67ffc4475c685b8a0cc6cdfd22d5b66482cd7850dc88f135ce2d3b1a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/policy-rc.d": {
+    "hash": "c2bcd9decf63ff2c0d9f473f38bc3607900530aad80f99139855d56678456230",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/pivot_root": {
+    "hash": "6c3e987418f9234620ec8a7d140f7e639557948d3cc3ff02b2732e8bb128cbb0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/pam_timestamp_check": {
+    "hash": "64d964f61203646935afd4b1ca585b3fec111b0e8692556ab81275c704a48f99",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/pam_namespace_helper": {
+    "hash": "b0ff59c7a906621eca1869f9f93c79ba1dc52fdaeed482e55c81aeda148764c0",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/pam_extrausers_update": {
+    "hash": "84500e763eb4fbf855d7e5a908aefdf0fb108e66d505d708e5ff8064fb5df6bb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/pam_extrausers_chkpwd": {
+    "hash": "d46d5b44a3ea41ee58b458b9e0ab3f4e9e94941fe6c662e959d633cbbe285d97",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/nologin": {
+    "hash": "a172d664fdb45cb5308df05b52f9ef183bc6b97d640ecec60378482a71808309",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/newusers": {
+    "hash": "9ca77f641d8c50f77a04c4ba14cf4ba96bbf204624f0a0b0f2a6489d81c63b90",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/mkswap": {
+    "hash": "a9c8f68f92aafda53483846a9b31a27ed2fc88ad8c1478625db8b4a0a2c085db",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/mklost+found": {
+    "hash": "faac205c54de7d374ac9587d3815ec515ff036ccda07fcb9f5d4cd68d27f61ed",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/mkhomedir_helper": {
+    "hash": "e1310312b4efef414698323d0e9fbe5dd66105fc8c9b195bffd55e708be52294",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/mkfs.minix": {
+    "hash": "cfd100c8e2c73d09c536e04f718114228f915216ca829bb9d488ad2fd7ff2806",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/mkfs.ext4": {
+    "hash": "84419f91298e173cf1569b3a9c957c9f3e26a28852a6025800ed9e0cd9227ea2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/mkfs.ext3": {
+    "hash": "84419f91298e173cf1569b3a9c957c9f3e26a28852a6025800ed9e0cd9227ea2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/mkfs.ext2": {
+    "hash": "84419f91298e173cf1569b3a9c957c9f3e26a28852a6025800ed9e0cd9227ea2",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/mkfs.cramfs": {
+    "hash": "a307d09a6563d6ac913bbc3fc0d95026b2c6771ff3960db4befab71082502c46",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/mkfs.bfs": {
+    "hash": "539b5f6fd591473e88212f9098e717f871a5e8c99a0d53255529be62706bc049",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/mkfs": {
+    "hash": "844f289eb79f7e84eb6b3a158417c906e4ce483bd642de2ad48264b19e793f5a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/mke2fs": {
+    "hash": "84419f91298e173cf1569b3a9c957c9f3e26a28852a6025800ed9e0cd9227ea2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/losetup": {
+    "hash": "a2dc9b7950c80d8c5a2ee9287c24668b83d13f2a81524e8efd562d69fc188b45",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/logsave": {
+    "hash": "9e2ad3589bdfb508165203d88b635de0717732d26e5fc281d70996ecd66f000e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/ldconfig.real": {
+    "hash": "2a73b3e810b948cc5f5273de496cbb8138b79f5205998dd851326a813bacffc0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/ldconfig": {
+    "hash": "bfd5df90c7f070feab584435f106f254ffffaa268a04de5b5c3bd61d59c092f3",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/ldattach": {
+    "hash": "359be578b27f5db43b6d2d05a4e6cbd2e2db19f949ffc2748ff612aefae00590",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/killall5": {
+    "hash": "7cc77d6d070b63e53336eb1233f1d2ceb131d185c200f0043537bfc7d0e4699c",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/isosize": {
+    "hash": "c97718e9d22d256f611cf0aaa2eec772656bd898ca83f93630ec503e0cd97973",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/invoke-rc.d": {
+    "hash": "1d389fa6f6297e77b2ba1d2df4a6ec60f4d4d37815b727889f38ba602e713f77",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/installkernel": {
+    "hash": "a9a13478fa2ebf2945f01a5275f9d9c02202ed28b320c990837926c22837ff75",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/initctl": {
+    "hash": "306c6ca7407560340797866e077e053627ad409277d1b9da58106fce4cf717cb",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/iconvconfig": {
+    "hash": "44b35c59aae884745455079991e82289d8ee586cf67d252b377e3f8c09869757",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/grpunconv": {
+    "hash": "1f5cbaf913f2c2640d8ed694ecf908a6947db730a68d37d44a9b8740bb17f4cf",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/grpconv": {
+    "hash": "dbaec3a2b4fd9f9060e7f9434229d1caada2f1ee21cb9a739c269b568b38bcd0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/grpck": {
+    "hash": "aee83ca1e576fbef7726a010a9ae8e7d932a675f1193d3e0b57442bd1becc526",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/groupmod": {
+    "hash": "71177b7e05d584571bcedfbb7e38d3ae06b4a5ec0bccff66563f158fa536fc74",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/groupmems": {
+    "hash": "6b0b3a4239f3a2b6f65383010ecc41c62453958335168f6b14a92351638d8316",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/groupdel": {
+    "hash": "225ff6279ae8ebbc9ec4449391330bc808a9f12808c01bd9f79675461e7e5799",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/groupadd": {
+    "hash": "379538392b98cbb3cb13727f1393120316c4384b119cc7b54a9199e7a2a88010",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/getty": {
+    "hash": "1d32d5d948f0f2282755069f2eefc9f5b8cf75f6bd80fa3c16cf6e15918c2eeb",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/fstrim": {
+    "hash": "71298995c26caa38eb0e038fb83488eb615b2dcc684d9a95ef62dd40acfbac12",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/fstab-decode": {
+    "hash": "ee045b92ba9ea8a1bca72a4420d14c014ac9cc21b195225c3f2cfc0d2457a080",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/fsfreeze": {
+    "hash": "883debc5468b125fd4b9f2a0e98a1604729c3c682da9612ffadeea7aa4f1ff49",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/fsck.minix": {
+    "hash": "fc0f2a96ca73bcdc846eb0011d9e5e336b58a80b444badda83a2565c407bb9c9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/fsck.ext4": {
+    "hash": "e08e5d3c172369356a92c5f20f28260bba5b7ae35726144e5bdf83383dee026a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/fsck.ext3": {
+    "hash": "e08e5d3c172369356a92c5f20f28260bba5b7ae35726144e5bdf83383dee026a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/fsck.ext2": {
+    "hash": "e08e5d3c172369356a92c5f20f28260bba5b7ae35726144e5bdf83383dee026a",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/fsck.cramfs": {
+    "hash": "daf3ef7e8ad42bc5db6783a0cb0b5e72d50e077e99d62d543bf08c750e227be2",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/fsck": {
+    "hash": "1d88fc6898bd19b3b4014791a69daf7c5626ad3908099c20d938d355d403e0e0",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/findfs": {
+    "hash": "5eee1a0955072eb1a8887e59034faa6135e0919f4f58f0648b3a521a8198dca5",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/filefrag": {
+    "hash": "0c8bd92874ab8b9526523f36272140f48a71200b53d2f0deca4cf54c6574e5d3",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/faillock": {
+    "hash": "3e2fb4425002ca975f70163ce7424ac8df6a0f28bf1599e175b023e9f88ec92a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/e4defrag": {
+    "hash": "bcd33c331ff41fe89e021d5998f44d10ec7e72dfa492e5daea22ec4416e74fef",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/e4crypt": {
+    "hash": "ecb395ae65540fbc3baba0de140939be6361c216c3b98f62be4b458c70065bcc",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/e2undo": {
+    "hash": "c4e783329a0ba14639c6ad8bf25d8d1e3f56c9e0956135d56b8e8e280025fd2e",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/e2scrub_all": {
+    "hash": "ca2883dfcc5568121cf4afe5d1556a4fdaa5e24c6677d56e1c03da07bfc5356b",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/e2scrub": {
+    "hash": "c5e1eda9531d83b3dabcc5d54d6ead03af0180f903a626fa429a02d2e9acd056",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/e2mmpstatus": {
+    "hash": "d997e5933faf949f7d275258b4292a5ed6ef1e279073d582063c1dc249718156",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/e2label": {
+    "hash": "3d1a5087c9b930d2f0c1e6f24a734ce34ef4fa64eabdccfe1ca1205024523df5",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/e2image": {
+    "hash": "b5926f05238f56a9816bbfe6adf7312b031a201e3e1fe27f3c8976c206a0f17a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/e2fsck": {
+    "hash": "e08e5d3c172369356a92c5f20f28260bba5b7ae35726144e5bdf83383dee026a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/e2freefrag": {
+    "hash": "f4d416d4eee3aa7593c1c6b0018c705bd2b6d8e9de046115baade7a051a6fb0a",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/dumpe2fs": {
+    "hash": "d997e5933faf949f7d275258b4292a5ed6ef1e279073d582063c1dc249718156",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/debugfs": {
+    "hash": "cf07372be2ea692e6b137b7175600232102a8676854eca189db42c903ff9d9c1",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/ctrlaltdel": {
+    "hash": "cc6d695c412adfd49f65729f361948094555be92863335490f98410497cffab4",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/cppw": {
+    "hash": "6917f8d2e56f5b1ea75878860f7336bdb6e8d90f88dd66b90d03c41318381b06",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/cpgr": {
+    "hash": "6917f8d2e56f5b1ea75878860f7336bdb6e8d90f88dd66b90d03c41318381b06",
+    "type": "\u0421\u0438\u043c\u043b\u0438\u043d\u043a"
+  },
+  "/usr/sbin/chroot": {
+    "hash": "679e151efdb3d80f6e2804e375de711cd581186c7f3a0ceb70505fe057896457",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/chpasswd": {
+    "hash": "a8e61119e7354a9f0989ac62f1bef18a30cb7face4d7ca31c9423bcb68d8a972",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/chmem": {
+    "hash": "6407c42e0cf193d2f793e2c4e6bdeacb6aee37ff40c20e4a9c1f6f34e136f797",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/chgpasswd": {
+    "hash": "84f09b16deb7743da5ceb8db1519b7678ac989b4bf5c8ca3a6d01609fcd85075",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/chcpu": {
+    "hash": "70870f3de9156140d45f54df30ad6da4ff1e7dfd49ed3417cddd07c64e740c4f",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/blockdev": {
+    "hash": "996ebe860f956a28f1d26604b975247ecdec43db9d832c91f03da6d3714b4037",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/blkzone": {
+    "hash": "095d8bacce6bb1e1554d26a0e810ce87a5986ef8336cf4334c6e2cab8c2f3b66",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/blkid": {
+    "hash": "5fdb134bd820208813f9ec0a976ed6eac4fae0a9d261d8cb77fc26f7f615c7be",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/blkdiscard": {
+    "hash": "501fa07b1e7b18776477ac13b01bc140d5e7cbf43e3efee0c1bb6e1b343a0bf9",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/badblocks": {
+    "hash": "4195752231ca01fb80d76078c9b43e11977644f3231f2286c3d510db2d118fc8",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/applygnupgdefaults": {
+    "hash": "fd3dd5e998504628720e5047af75f2af198f016bc75ee5f8f6eabd735972cfe2",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/agetty": {
+    "hash": "1d32d5d948f0f2282755069f2eefc9f5b8cf75f6bd80fa3c16cf6e15918c2eeb",
+    "type": "\u0411\u0438\u043d\u0430\u0440\u043d\u044b\u0439"
+  },
+  "/usr/sbin/addgnupghome": {
+    "hash": "f038f9525fa205e19477e31f57772981e87f85f7e2d84348ddadf49d3c67ba4b",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/usr/sbin/add-shell": {
+    "hash": "5f1dfc6dd41bb0ef61e9de280b1ddecc6c3a23fa07a2eea293032fe1e488ea2d",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/app/server.py": {
+    "hash": "05429ac93f63c99468a629a4ade17b6f69bec1c40310e1693aa47aa59e7067f3",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/app/python_file.py": {
+    "hash": "f5ec26fda2ebce20fc7dcd044a33c7618bd911a31ce5b9ea50db3fa8e17fca18",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  },
+  "/app/attack.sh": {
+    "hash": "64ebef30688a2b55659a9403dfeb81ff44d0492c386fa56bd4fcfd9777ad482b",
+    "type": "\u0421\u043a\u0440\u0438\u043f\u0442"
+  }
+}
