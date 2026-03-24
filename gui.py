@@ -8,7 +8,9 @@ import sys
 import json
 import datetime
 
+# объявляем класс приложения
 class SBOMGuardApp:
+    # базовая конфигурация
     def __init__(self, root):
         self.root = root
         self.root.title("SBOM-Guard eBPF")
@@ -29,11 +31,13 @@ class SBOMGuardApp:
         self.style.configure('TButton', font=('Helvetica', 14, 'bold'), padding=5)
         self.style.configure('TLabelframe.Label', font=('Helvetica', 15, 'bold'))
         
+        # возможность передачи событий из фоновых потоков в gui
         self.gui_queue = queue.Queue()
         self.monitors = {} 
         self.image_to_whitelist = {}
         self.tab_tables = {} 
 
+        # объявляем панели
         self.notebook = ttk.Notebook(root)
         self.notebook.pack(fill='both', expand=True, padx=15, pady=15)
 
@@ -49,9 +53,12 @@ class SBOMGuardApp:
         self.notebook.add(self.policy_frame, text="Управление политиками")
         self.setup_policy_tab()
 
+        # проверяем очередь чтобы определять новые события
         self.root.after(100, self.process_queue)
 
+    # объявление панели администратора
     def setup_dashboard(self):
+        # объявляем поля, кнопки и объекты
         top_frame = ttk.LabelFrame(self.dashboard_frame, text="Создание нового профиля")
         top_frame.pack(fill='x', padx=15, pady=10)
 
@@ -107,6 +114,7 @@ class SBOMGuardApp:
         scrollbar.pack(side='right', fill='y')
         self.dash_tree.pack(side='left', fill='both', expand=True, padx=5, pady=5)
 
+    # объявление панели настроек
     def setup_settings_tab(self):
         self.cfg_elf = tk.BooleanVar(value=True)
         self.cfg_libs = tk.BooleanVar(value=True)
@@ -115,6 +123,7 @@ class SBOMGuardApp:
         self.cfg_text_app = tk.BooleanVar(value=True)
         self.cfg_symlinks = tk.BooleanVar(value=True)
 
+        # редактирование типов файлов
         set_frame = ttk.LabelFrame(self.settings_frame, text="Типы файлов для добавления в белый список")
         set_frame.pack(fill='x', padx=20, pady=10, ipadx=10, ipady=10)
 
@@ -125,6 +134,7 @@ class SBOMGuardApp:
         ttk.Checkbutton(set_frame, text="Текстовые скрипты", variable=self.cfg_text_app).pack(anchor='w', pady=5)
         ttk.Checkbutton(set_frame, text="Символические ссылки (Symlinks)", variable=self.cfg_symlinks).pack(anchor='w', pady=15)
 
+        # редактирование папок для анализа
         dirs_frame = ttk.LabelFrame(self.settings_frame, text="Директории для сканирования")
         dirs_frame.pack(fill='both', expand=True, padx=20, pady=10, ipadx=10, ipady=10)
 
@@ -150,6 +160,7 @@ class SBOMGuardApp:
         
         ttk.Label(self.settings_frame, text="* Изменение настроек повлияет только на новые профили.", foreground="gray").pack(anchor='w', padx=20, pady=10)
 
+    # добавить новую директорию в список
     def add_scan_dir(self):
         new_dir = self.new_dir_entry.get().strip()
         if not new_dir:
@@ -162,13 +173,16 @@ class SBOMGuardApp:
         self.dir_listbox.insert(tk.END, new_dir)
         self.new_dir_entry.delete(0, tk.END)
 
+    # удалить выбранную директорию из списка
     def remove_scan_dir(self):
         selected = self.dir_listbox.curselection()
         if not selected:
             return messagebox.showwarning("Внимание", "Выберите директорию для удаления!")
         self.dir_listbox.delete(selected[0])
 
+    # объявляем вкладку ручного редактирвоания профилей
     def setup_policy_tab(self):
+        # выбрать образ для которого изменения применять
         sel_frame = ttk.Frame(self.policy_frame)
         sel_frame.pack(fill='x', padx=15, pady=15)
         ttk.Label(sel_frame, text="Выберите образ:").pack(side='left', padx=10)
@@ -202,6 +216,7 @@ class SBOMGuardApp:
         self.rm_path_entry.grid(row=0, column=1, padx=10, pady=15, sticky='w')
         ttk.Button(rm_frame, text="Удалить файл", command=self.do_remove_file).grid(row=0, column=2, padx=15, pady=15)
 
+    # начать генерацию профиля в отдельном потоке
     def start_generation(self):
         image_name = self.img_entry.get().strip()
         if not image_name: return messagebox.showerror("Ошибка", "Введите имя образа!")
@@ -209,7 +224,8 @@ class SBOMGuardApp:
         scan_dirs = list(self.dir_listbox.get(0, tk.END))
         if not scan_dirs:
             return messagebox.showerror("Ошибка", "Список директорий для сканирования пуст!")
-
+        
+        # собираем конфигурацию для сканирования
         scan_config = {
             'elf': self.cfg_elf.get(), 'libs': self.cfg_libs.get(),
             'shell': self.cfg_shell.get(), 'python': self.cfg_python.get(),
@@ -218,8 +234,10 @@ class SBOMGuardApp:
         }
         
         self.add_btn.config(state='disabled')
+        # генерация запускается в отдельном потоке
         threading.Thread(target=self._generate_thread, args=(image_name, scan_config), daemon=True).start()
 
+    # фоновая задача для target=self._generate_thread
     def _generate_thread(self, image_name, scan_config):
         def update_progress(msg): self.gui_queue.put(('status', msg))
         try:
@@ -230,7 +248,9 @@ class SBOMGuardApp:
         finally:
             self.gui_queue.put(('enable_btn',))
 
+    # объявляем отдельное окно для контейнера
     def create_container_tab(self, image_name, whitelist_file):
+        # журнал мониторинга, запуск и остановка
         self.image_to_whitelist[image_name] = whitelist_file
         self.policy_combo['values'] = list(self.image_to_whitelist.keys())
         if not self.policy_combo.get(): self.policy_combo.current(0)
@@ -252,6 +272,7 @@ class SBOMGuardApp:
         if auto_cid:
             id_entry.insert(0, auto_cid)
 
+        # запуск остановка мониторинга
         def toggle_monitor():
             cid = id_entry.get().strip()
             if not cid: return messagebox.showwarning("Внимание", "Укажите ID контейнера!")
@@ -261,8 +282,10 @@ class SBOMGuardApp:
                 stop_event.clear()
                 
                 def log_callback(event_data):
+                    # передаем собития в основную нить через очередь.
                     self.gui_queue.put(('log', cid, log_tree, event_data))
                 
+                # запускаем отдельный поток для мониторинга
                 is_prevention_enabled_cb = lambda: self.prevention_mode.get()
                 t = threading.Thread(target=core.start_monitor, 
                                      args=(cid, whitelist_file, log_callback, stop_event, is_prevention_enabled_cb), 
@@ -272,8 +295,10 @@ class SBOMGuardApp:
             else:
                 btn.config(text="▶ Запустить мониторинг")
                 id_entry.config(state='normal')
+                # устанавливаем stop_event для завершения мониторинга
                 stop_event.set()
 
+        # объявляем журнал с логами событий
         btn = ttk.Button(ctrl_frame, text="▶ Запустить мониторинг", command=toggle_monitor)
         btn.pack(side='left', padx=15)
 
@@ -342,6 +367,7 @@ class SBOMGuardApp:
         tree.pack(side='left', fill='both', expand=True)
         paned.add(list_frame, weight=2)
 
+        # делаем поиск по файлам
         count_var = tk.StringVar(value="Всего: 0")
         ttk.Label(side_frame, textvariable=count_var, font=('Helvetica', 16, 'bold')).pack(anchor='w', pady=(0, 20))
 
@@ -358,6 +384,7 @@ class SBOMGuardApp:
         
         self.refresh_table(image_name)
 
+    # при закрытии вкладки контейнера останавливаем мониторинг
     def close_container_tab(self, image_name, tab_widget, stop_event):
         if messagebox.askyesno("Подтверждение", f"Закрыть вкладку '{image_name}'?\nФайлы политик сохранятся на диске."):
             stop_event.set()
@@ -369,6 +396,7 @@ class SBOMGuardApp:
                 self.policy_combo.set('')
                 if self.policy_combo['values']: self.policy_combo.current(0)
 
+    # обновляем отображение булого списка на вкладке контейнера
     def refresh_table(self, image_name):
         if image_name not in self.tab_tables: return
         tree, count_var, search_var = self.tab_tables[image_name]
@@ -388,6 +416,7 @@ class SBOMGuardApp:
             
             total_count = len(data)
             
+            # добавленные вручную записи отображаются вверху списка
             def get_sort_key(item):
                 path, info = item
                 is_manual = False
@@ -395,6 +424,7 @@ class SBOMGuardApp:
                     is_manual = (info.get('type') == 'Добавлен вручную')
                 return (not is_manual, path)
 
+            # перечитываем белый список для поиск изменений
             for path, info in sorted(data.items(), key=get_sort_key):
                 if search_query in path.lower():
                     if isinstance(info, dict):
@@ -413,6 +443,7 @@ class SBOMGuardApp:
         if search_query: count_var.set(f"Всего: {total_count}\nНайдено: {visible_count}")
         else: count_var.set(f"Всего: {total_count}")
 
+    # добавляем новый путь в профиль
     def do_add_file(self):
         img = self.policy_combo.get()
         if not img: return messagebox.showerror("Ошибка", "Выберите образ!")
@@ -431,6 +462,7 @@ class SBOMGuardApp:
         except Exception as e:
             messagebox.showerror("Ошибка", str(e))
 
+    # удаляем выбранный путь из профиля
     def do_remove_file(self):
         img = self.policy_combo.get()
         path = self.rm_path_entry.get().strip()
@@ -446,6 +478,7 @@ class SBOMGuardApp:
         except Exception as e:
             messagebox.showerror("Ошибка", str(e))
 
+    # удаляем выбранную запись из таблицы из профиля
     def delete_selected_from_table(self, image_name):
         tree = self.tab_tables[image_name][0]
         selected = tree.selection()
@@ -457,11 +490,14 @@ class SBOMGuardApp:
             if core.remove_file_from_whitelist(path_to_remove, wl_file):
                 self.refresh_table(image_name)
 
+    # обрабатываем сообщения из всех потоков
     def process_queue(self):
         try:
             while True:
                 msg = self.gui_queue.get_nowait()
                 msg_type = msg[0]
+
+                # проверяем тип сообщения
 
                 if msg_type == 'status':
                     self.status_var.set(msg[1])
@@ -477,6 +513,7 @@ class SBOMGuardApp:
                     if 'msg' in event_data:
                         log_tree.insert("", 0, values=(now, f"[{level}]", event_data['msg'], "", "", "", ""), tags=(level.lower(),))
                     else:
+                        # логируем
                         path = event_data['path']
                         reason = event_data['reason']
                         action = event_data['action']
@@ -485,13 +522,17 @@ class SBOMGuardApp:
                         
                         log_tree.insert("", 0, values=(now, f"[{level}]", path, file_type, pid, reason, action), tags=(level.lower(),))
 
-                        if level in['ALERT', 'BLOCK']:
+                        # в панель администратора выносится только важное
+                    if level in['ALERT', 'BLOCK']:
                             self.dash_tree.insert("", 0, values=(now, cid[:8], path, file_type, pid, reason, action), tags=(level.lower(),))
         except queue.Empty:
             pass
+        
+        # проверяем очередь на новые события
         self.root.after(100, self.process_queue)
 
 if __name__ == "__main__":
+    # необходимы повышенные права
     if os.geteuid() != 0:
         print("\033[91mОШИБКА: GUI должен быть запущен с правами sudo!\033[0m")
         sys.exit(1)
